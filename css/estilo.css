@@ -489,3 +489,32 @@ svg use { pointer-events: none; }
 }
 @media (max-width: 1060px) { .linha-tempo::after { display: none; } }
 @media (max-width: 640px) { .peca--c1 { left: 5%; top: 5%; width: 46px; height: 20px; } .peca--c2 { right: 5%; bottom: 5%; } }
+
+/* ---------- Vídeo do painel (comissões) ---------- */
+.video-painel { width: 100%; }
+.tela-video { --dobra: 30px; margin: 0; background: #1A1A1C; border-radius: 16px; overflow: hidden; box-shadow: 0 40px 80px -30px rgba(0,0,0,.9), 0 0 0 1px var(--linha); }
+.tela-video::before { background: var(--rose); }
+.tela-video video { display: block; width: 100%; height: auto; aspect-ratio: 1080 / 674; background: #F1F3F5; }
+.video-painel .painel__nota { margin-top: 12px; }
+
+/* ---------- Perguntas frequentes como conversa de WhatsApp ---------- */
+.duvidas__sub { margin-top: 10px; color: var(--cinza); }
+.duvidas__lista { border-top: 0; display: grid; gap: 14px; padding: 26px clamp(14px, 3vw, 30px); border-radius: 22px; background: radial-gradient(circle at 15% 0%, rgba(63,110,140,.16), transparent 55%), #121214; box-shadow: 0 0 0 1px var(--linha); }
+.duvidas details { border-bottom: 0; display: flex; flex-direction: column; }
+.duvidas summary { align-self: flex-end; max-width: min(85%, 34rem); padding: 12px 16px 12px 16px; border-radius: 18px 18px 4px 18px; background: #23394A; color: #fff; font-size: 1rem; font-weight: 500; line-height: 1.4; transition: background .2s; }
+.duvidas summary:hover { background: #2C4759; }
+.duvidas summary::after { content: "✓✓"; position: static; display: inline-block; width: auto; height: auto; margin: 0 0 0 10px; background: none; font-size: .7rem; letter-spacing: -2px; color: var(--aco-claro); transform: none; vertical-align: middle; }
+.duvidas details[open] summary::after { transform: none; color: #7FD1FF; }
+.duvidas details p { align-self: flex-start; position: relative; max-width: min(85%, 36rem); margin-top: 10px; padding: 26px 16px 12px; border-radius: 18px 18px 18px 4px; background: #1F1F23; color: var(--giz); line-height: 1.5; box-shadow: 0 0 0 1px var(--linha); }
+.duvidas details p::before { content: "Fiob"; position: absolute; left: 16px; top: 8px; font-size: .72rem; font-weight: 700; color: var(--rose-claro); }
+.digitando { align-self: flex-start; display: none; overflow: hidden; box-sizing: border-box; height: 31px; gap: 4px; margin-top: 10px; padding: 12px 14px; border-radius: 18px 18px 18px 4px; background: #1F1F23; }
+.digitando i { width: 7px; height: 7px; border-radius: 50%; background: var(--cinza); }
+@media (prefers-reduced-motion: no-preference) {
+  .anima .duvidas details[open] .digitando { display: flex; width: fit-content; animation: some-digitando 0s linear .9s forwards; }
+  .anima .digitando i { animation: pula 1s ease-in-out infinite; }
+  .anima .digitando i:nth-child(2) { animation-delay: .15s; } .anima .digitando i:nth-child(3) { animation-delay: .3s; }
+  .anima .duvidas details[open] p { animation: balao .35s cubic-bezier(.2,.7,.2,1) .9s both; }
+  @keyframes pula { 0%, 60%, 100% { transform: none; opacity: .5; } 30% { transform: translateY(-4px); opacity: 1; } }
+  @keyframes some-digitando { to { opacity: 0; height: 0; padding-top: 0; padding-bottom: 0; margin-top: 0; } }
+  @keyframes balao { from { opacity: 0; transform: translateY(8px) scale(.96); transform-origin: left bottom; } to { opacity: 1; transform: none; } }
+}

@@ -169,3 +169,9 @@
   window.addEventListener('resize', atualizar);
   atualizar();
 })();
+
+// Vídeo do painel: parado (com controles) para quem pede menos movimento
+(function () {
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.querySelectorAll('.js-video').forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+})();

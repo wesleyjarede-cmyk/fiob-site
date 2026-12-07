@@ -12,6 +12,12 @@
   });
   document.querySelectorAll('.chips li').forEach(function (li, i) { li.style.setProperty('--i', i); });
 
+  // perguntas: três pontinhos de "digitando" antes da resposta
+  document.querySelectorAll('.duvidas details p').forEach(function (p) {
+    var d = document.createElement('span'); d.className = 'digitando'; d.setAttribute('aria-hidden', 'true'); d.innerHTML = '<i></i><i></i><i></i>';
+    p.parentNode.insertBefore(d, p);
+  });
+
   // o que surge ao rolar (itens de uma mesma lista entram um depois do outro)
   var grupos = ['.secao h2', '.clientes__cab p', '.beneficios__cab p', '.recurso__lead', '.zap__lead',
     '.dores__lista > li', '.trilho > .card', '.lista-ok > li', '.painel', '.linha-tempo > li', '.zap__extra > div',
