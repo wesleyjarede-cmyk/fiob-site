@@ -87,6 +87,7 @@
         <div class="clientes__cab">
           <h2 id="t-clientes">Um site com a cara de cada negócio.</h2>
           <p>Barbearia, sobrancelha ou unhas: o sistema é o mesmo, o visual é feito sob medida. Os marcados como exemplo são demonstrações criadas pelo Fiob.</p>
+          <div class="clientes__controles">
           <div class="filtros" role="group" aria-label="Filtrar por tipo de negócio">
             <button type="button" class="filtro" data-tipo="todos" aria-pressed="true">Todos</button>
             <button type="button" class="filtro" data-tipo="barbearia" aria-pressed="false">Barbearia</button>
@@ -97,9 +98,12 @@
             <button type="button" class="alternar__b" data-modo="celular" aria-pressed="true">Celular</button>
             <button type="button" class="alternar__b" data-modo="computador" aria-pressed="false">Computador</button>
           </div>
+          </div>
         </div>
 
-        <ul class="vitrine" data-modo="celular">
+        <div class="palco" aria-roledescription="carrossel" aria-label="Sites de clientes e exemplos">
+
+        <ul class="vitrine" data-modo="celular" aria-live="polite">
           <li class="caso" data-tipo="sobrancelha">
             <a href="exemplos/sobrancelha/index.html" target="_blank" rel="noopener">
               <div class="caso__img canto"><span class="selo">Exemplo</span><img loading="lazy" src="img/clientes/exemplo-sobrancelha-celular.webp" data-celular="img/clientes/exemplo-sobrancelha-celular.webp" data-computador="img/clientes/exemplo-sobrancelha-computador.webp" width="600" height="1299" alt="Exemplo de site para estúdio de sobrancelhas"></div>
@@ -149,6 +153,12 @@
             </a>
           </li>
         </ul>
+          <div class="palco__setas">
+            <button type="button" class="seta js-vit-ant" aria-label="Site anterior"><svg aria-hidden="true"><use href="#ic-seta"/></svg></button>
+            <div class="pontos" role="group" aria-label="Escolher site"></div>
+            <button type="button" class="seta seta--prox js-vit-prox" aria-label="Próximo site"><svg aria-hidden="true"><use href="#ic-seta"/></svg></button>
+          </div>
+        </div>
       </div>
     </section>
 
