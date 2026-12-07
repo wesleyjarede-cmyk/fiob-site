@@ -1,0 +1,7 @@
+node_modules/
+.env
+*.log
+capturas-teste/
+videos/
+*.mp4
+*.mov

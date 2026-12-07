@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fiob · Site, agenda e financeiro para negócios de beleza</title>
+  <meta name="description" content="O Fiob cria o site da sua barbearia ou salão com a sua marca, organiza a agenda, avisa os clientes no WhatsApp e soma o caixa de cada atendimento.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0A0A0A">
+  <link rel="icon" href="img/marca/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/marca/icone-180.png">
+  <link rel="preload" href="fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/marca.css">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <!-- desenhos usados várias vezes -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="logo" viewBox="0 0 346 180">
+        <path d="M20 170 V10 H76 V34 H42 V170 Z" fill="var(--giz)"/>
+        <polygon points="20,10 76,10 76,34 41.6,34" fill="var(--rose)"/>
+        <path d="M18 8 L43.5 35.5" stroke="var(--fundo)" stroke-width="3.2"/>
+        <rect x="2" y="70" width="58" height="20" fill="var(--giz)"/>
+        <rect x="92" y="70" width="20" height="100" fill="var(--giz)"/>
+        <rect x="92" y="38" width="20" height="20" fill="var(--giz)"/>
+        <g fill="none" stroke="var(--giz)" stroke-width="20"><circle cx="178" cy="120" r="40"/><circle cx="294" cy="120" r="40"/></g>
+        <rect x="244" y="10" width="20" height="160" fill="var(--giz)"/>
+      </symbol>
+      <symbol id="ic-whats" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></symbol>
+      <symbol id="ic-insta" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4Z"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></symbol>
+      <symbol id="ic-seta" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></symbol>
+      <symbol id="dobra" viewBox="0 0 56 24"><polygon points="0,0 56,0 56,24 21.6,24" fill="var(--rose)"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo" id="topo">
+    <div class="topo__in">
+      <a class="topo__logo" href="#topo" aria-label="Fiob, voltar ao início"><svg viewBox="0 0 346 180" aria-hidden="true"><use href="#logo"/></svg></a>
+      <nav class="topo__menu" aria-label="Principal">
+        <a href="#clientes">Clientes</a>
+        <a href="#beneficios">Benefícios</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <a class="botao botao--rose botao--p js-whats" href="#contato">Quero o Fiob</a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- ABERTURA -->
+    <section class="abertura">
+      <div class="abertura__in">
+        <div class="abertura__texto">
+          <h1>Seu negócio de beleza com site próprio, agenda online e caixa organizado.</h1>
+          <p class="abertura__lead">O Fiob monta o site com a cara da sua barbearia ou salão. Seus clientes marcam sozinhos, o WhatsApp avisa e você acompanha tudo num painel só.</p>
+          <div class="abertura__acoes">
+            <a class="botao botao--rose js-whats" href="#contato"><svg aria-hidden="true"><use href="#ic-whats"/></svg>Quero o Fiob</a>
+            <a class="link-linha" href="#clientes">Ver sites de clientes</a>
+          </div>
+        </div>
+
+        <div class="abertura__visual" aria-hidden="true">
+          <div class="brilho"></div>
+          <figure class="navegador canto">
+            <div class="navegador__barra"><i></i><i></i><i></i><span>junincorte.fiob.com.br</span></div>
+            <img src="img/clientes/junincorte-computador.webp" width="1280" height="800" alt="">
+          </figure>
+          <figure class="celular flutua">
+            <img src="img/clientes/gbbarbearia-celular.webp" width="600" height="1299" alt="">
+          </figure>
+          <svg class="peca peca--1"><use href="#dobra"/></svg>
+          <svg class="peca peca--2"><use href="#dobra"/></svg>
+          <svg class="peca peca--3"><use href="#dobra"/></svg>
+        </div>
+      </div>
+
+      <div class="numeros">
+        <dl class="numeros__lista">
+          <div><dt>4</dt><dd>negócios com site no ar</dd></div>
+          <div><dt>0</dt><dd>aplicativo para o cliente baixar</dd></div>
+          <div><dt>24h e 2h</dt><dd>lembrete no WhatsApp antes do horário</dd></div>
+        </dl>
+        <div class="numeros__clientes">
+          <ul class="pilha">
+            <li><img src="img/clientes/junincorte-logo.webp" alt="Junin Corte" width="80" height="80"></li>
+            <li><img src="img/clientes/ducorte-logo.webp" alt="DuCorte" width="80" height="80"></li>
+            <li><img src="img/clientes/gbbarbearia-logo.webp" alt="GB Barbearia" width="80" height="80"></li>
+            <li><img src="img/clientes/mistergusta-logo.webp" alt="Mister Gustha" width="80" height="80"></li>
+          </ul>
+          <p>Junin Corte, DuCorte, GB Barbearia e Mister Gustha já atendem pelo Fiob.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLIENTES -->
+    <section class="secao clientes" id="clientes" aria-labelledby="t-clientes">
+      <div class="clientes__in">
+        <div class="clientes__cab">
+          <h2 id="t-clientes">Cada cliente com a sua própria cara.</h2>
+          <p>Estes são sites que criamos e que estão no ar agora. Mesmo sistema por trás, visual feito sob medida para cada negócio.</p>
+          <div class="alternar" role="group" aria-label="Ver os sites no">
+            <button type="button" class="alternar__b" data-modo="celular" aria-pressed="true">Celular</button>
+            <button type="button" class="alternar__b" data-modo="computador" aria-pressed="false">Computador</button>
+          </div>
+        </div>
+
+        <ul class="vitrine" data-modo="celular">
+          <li class="caso">
+            <a href="https://junincorte.fiob.com.br/" target="_blank" rel="noopener">
+              <div class="caso__img canto"><img loading="lazy" src="img/clientes/junincorte-celular.webp" data-celular="img/clientes/junincorte-celular.webp" data-computador="img/clientes/junincorte-computador.webp" width="600" height="1299" alt="Página inicial do site da Junin Corte"></div>
+              <h3>Junin Corte</h3>
+              <p>Preto e azul, desenhos de giz e vídeo do corte na abertura.</p>
+              <span class="caso__link">Abrir o site</span>
+            </a>
+          </li>
+          <li class="caso">
+            <a href="https://ducorte.fiob.com.br/" target="_blank" rel="noopener">
+              <div class="caso__img canto"><img loading="lazy" src="img/clientes/ducorte-celular.webp" data-celular="img/clientes/ducorte-celular.webp" data-computador="img/clientes/ducorte-computador.webp" width="600" height="1299" alt="Página inicial do site da DuCorte"></div>
+              <h3>DuCorte</h3>
+              <p>Letra pintada à mão, dourado discreto e horários no rodapé.</p>
+              <span class="caso__link">Abrir o site</span>
+            </a>
+          </li>
+          <li class="caso">
+            <a href="https://gbbarbearia.fiob.com.br/" target="_blank" rel="noopener">
+              <div class="caso__img canto"><img loading="lazy" src="img/clientes/gbbarbearia-celular.webp" data-celular="img/clientes/gbbarbearia-celular.webp" data-computador="img/clientes/gbbarbearia-computador.webp" width="600" height="1299" alt="Página inicial do site da GB Barbearia"></div>
+              <h3>GB Barbearia</h3>
+              <p>Preto e ouro, coroa na logo e botão de agendar em destaque.</p>
+              <span class="caso__link">Abrir o site</span>
+            </a>
+          </li>
+          <li class="caso">
+            <a href="https://mistergusta.fiob.com.br/" target="_blank" rel="noopener">
+              <div class="caso__img canto"><img loading="lazy" src="img/clientes/mistergusta-celular.webp" data-celular="img/clientes/mistergusta-celular.webp" data-computador="img/clientes/mistergusta-computador.webp" width="600" height="1299" alt="Página inicial do site da Mister Gustha"></div>
+              <h3>Mister Gustha</h3>
+              <p>Azul gelo, letra de grafite e os horários livres logo na entrada.</p>
+              <span class="caso__link">Abrir o site</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- BENEFÍCIOS -->
+    <section class="secao beneficios" id="beneficios" aria-labelledby="t-beneficios">
+      <div class="beneficios__cab">
+        <div>
+          <h2 id="t-beneficios">Tudo o que o seu negócio precisa, sem planilha e sem caderno.</h2>
+          <p>Do primeiro clique do cliente até o fechamento do caixa.</p>
+        </div>
+        <div class="setas">
+          <button type="button" class="seta js-ant" aria-label="Benefício anterior"><svg aria-hidden="true"><use href="#ic-seta"/></svg></button>
+          <button type="button" class="seta seta--prox js-prox" aria-label="Próximo benefício"><svg aria-hidden="true"><use href="#ic-seta"/></svg></button>
+        </div>
+      </div>
+
+      <ul class="trilho" tabindex="0" aria-label="Benefícios do Fiob (role para o lado)">
+        <li class="card">
+          <div class="mini mini--marca" aria-hidden="true">
+            <span class="mini__url">sua-barbearia.fiob.com.br</span>
+            <span class="mini__cores"><i style="background:#C9A227"></i><i style="background:#2563EB"></i><i style="background:#A95A66"></i><i style="background:#F4F1F0"></i></span>
+          </div>
+          <h3>Site com a sua marca</h3>
+          <p>Logo, cores, fontes, fotos e vídeo do seu negócio. Endereço próprio e QR code para imprimir no balcão.</p>
+        </li>
+        <li class="card">
+          <div class="mini mini--horas" aria-hidden="true">
+            <span>09:00</span><span>09:45</span><span class="ativo">10:30</span><span>11:15</span><span>14:00</span><span>15:30</span>
+          </div>
+          <h3>O cliente marca sozinho</h3>
+          <p>Sem baixar aplicativo e sem criar senha. Só aparecem horários livres de verdade, respeitando pausas e folgas.</p>
+        </li>
+        <li class="card">
+          <div class="mini mini--zap" aria-hidden="true">
+            <span class="balao">Lembrete: seu horário é amanhã às 10:30. Para remarcar, use o link.</span>
+          </div>
+          <h3>Avisos no WhatsApp</h3>
+          <p>Confirmação na hora, lembretes 24h e 2h antes e aviso de remarcação. Cada profissional recebe os horários dele.</p>
+        </li>
+        <li class="card">
+          <div class="mini mini--caixa" aria-hidden="true">
+            <span><b>Pix</b><i style="--w:78%"></i></span>
+            <span><b>Cartão</b><i style="--w:52%"></i></span>
+            <span><b>Dinheiro</b><i style="--w:30%"></i></span>
+          </div>
+          <h3>Caixa que fecha sozinho</h3>
+          <p>Cada atendimento concluído entra no financeiro: Pix, dinheiro e cartão, comissão calculada e relatórios em PDF e planilha.</p>
+        </li>
+        <li class="card">
+          <div class="mini mini--equipe" aria-hidden="true">
+            <span><i>D</i>Dono <em>vê tudo</em></span>
+            <span><i>P</i>Profissional <em>vê a agenda dele</em></span>
+          </div>
+          <h3>Equipe no lugar certo</h3>
+          <p>Cada profissional com acesso próprio, vendo a agenda e a comissão dele. O faturamento do negócio fica com o dono.</p>
+        </li>
+        <li class="card">
+          <div class="mini mini--ia" aria-hidden="true">
+            <span class="balao balao--eu">Cancela o horário das 15h.</span>
+            <span class="balao">Vou cancelar o horário das 15h. Confirma? Responda SIM.</span>
+          </div>
+          <h3>Pergunte ao sistema pelo WhatsApp</h3>
+          <p>Recurso extra para o dono e a equipe: consulte agenda e faturamento por mensagem. Qualquer ação só acontece depois do seu SIM.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- FAIXA DE CLIENTES -->
+    <section class="faixa" aria-label="Quem já usa o Fiob">
+      <ul>
+        <li><img loading="lazy" src="img/clientes/junincorte-logo.webp" alt="Junin Corte" height="48"></li>
+        <li><img loading="lazy" src="img/clientes/ducorte-logo.webp" alt="DuCorte" height="48"></li>
+        <li><img loading="lazy" src="img/clientes/gbbarbearia-logo.webp" alt="GB Barbearia" height="48"></li>
+        <li><img loading="lazy" src="img/clientes/mistergusta-logo.webp" alt="Mister Gustha" height="48"></li>
+      </ul>
+    </section>
+
+    <!-- COMO FUNCIONA -->
+    <section class="secao passos" id="como-funciona" aria-labelledby="t-passos">
+      <h2 id="t-passos">Do primeiro “oi” ao site no ar.</h2>
+      <ol class="passos__lista">
+        <li>
+          <span class="passos__n">1</span>
+          <h3>A gente conversa</h3>
+          <p>Pelo WhatsApp, mostramos o sistema com os seus serviços, apresentamos os planos e tiramos as dúvidas.</p>
+        </li>
+        <li>
+          <span class="passos__n">2</span>
+          <h3>A equipe Fiob monta o seu site</h3>
+          <p>Com a sua logo, as suas cores e as suas fotos. Você confere e pede os ajustes.</p>
+        </li>
+        <li>
+          <span class="passos__n">3</span>
+          <h3>Seus clientes já podem marcar</h3>
+          <p>Você recebe o endereço e o QR code. Serviços, preços e horários você mesmo muda no painel, na hora.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- DÚVIDAS -->
+    <section class="secao duvidas" id="duvidas" aria-labelledby="t-duvidas">
+      <h2 id="t-duvidas">Perguntas frequentes</h2>
+      <div class="duvidas__lista">
+        <details>
+          <summary>Preciso instalar alguma coisa?</summary>
+          <p>Não. O Fiob funciona no navegador do computador e do celular. O cliente agenda pela página do seu negócio, sem baixar aplicativo e sem criar senha.</p>
+        </details>
+        <details>
+          <summary>Serve só para barbearia?</summary>
+          <p>O Fiob nasceu em barbearias e serve para negócios de beleza que trabalham com hora marcada e profissionais com agenda própria. Na conversa a gente confere se atende o seu caso.</p>
+        </details>
+        <details>
+          <summary>Eu mesmo mudo a aparência do site?</summary>
+          <p>A equipe Fiob monta e ajusta a aparência com você: logo, cores, fotos e estilo. Serviços, preços e horários você atualiza no painel, e o site muda na hora.</p>
+        </details>
+        <details>
+          <summary>O Fiob recebe os pagamentos dos clientes?</summary>
+          <p>Não. O cliente paga no seu negócio, como já paga hoje. No painel você registra como foi pago (Pix, dinheiro ou cartão), e isso alimenta o financeiro, a comissão e os relatórios.</p>
+        </details>
+        <details>
+          <summary>A IA do WhatsApp conversa com os meus clientes?</summary>
+          <p>Não. A IA é um recurso extra para o dono e a equipe consultarem o negócio. Os clientes usam um menu automático por números para marcar, remarcar ou cancelar.</p>
+        </details>
+        <details>
+          <summary>O WhatsApp é a integração oficial?</summary>
+          <p>Não. O Fiob conecta o número do seu negócio como um aparelho, igual ao WhatsApp Web. As mensagens dependem dessa conexão e podem atrasar; o painel mostra a situação dos envios. Só mensagens de atendimento, nunca propaganda em massa.</p>
+        </details>
+        <details>
+          <summary>Como os meus dados ficam protegidos?</summary>
+          <p>Cada negócio tem os dados separados. O dono entra com senha e um código enviado por e-mail, e há cópia de segurança todos os dias. O suporte só acessa com a sua autorização, por 24 horas.</p>
+        </details>
+        <details>
+          <summary>Quanto custa?</summary>
+          <p>Chame a gente no WhatsApp para conhecer os planos e ver qual combina com o tamanho da sua equipe.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="contato" id="contato" aria-labelledby="t-contato">
+      <svg class="peca peca--c1" aria-hidden="true"><use href="#dobra"/></svg>
+      <svg class="peca peca--c2" aria-hidden="true"><use href="#dobra"/></svg>
+      <h2 id="t-contato">Quer o Fiob no seu negócio?</h2>
+      <p>Chame no WhatsApp. A gente mostra o sistema funcionando com os seus serviços.</p>
+      <a class="botao botao--rose botao--g js-whats" href="#contato"><svg aria-hidden="true"><use href="#ic-whats"/></svg>Chamar no WhatsApp</a>
+      <p class="contato__aviso" hidden>O número do WhatsApp ainda não foi configurado.</p>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="rodape__in">
+      <div>
+        <svg class="rodape__logo" viewBox="0 0 346 180" role="img" aria-label="Fiob"><use href="#logo"/></svg>
+        <p>Site, agenda e financeiro para negócios de beleza.</p>
+      </div>
+      <nav aria-label="Rodapé">
+        <a href="#clientes">Clientes</a>
+        <a href="#beneficios">Benefícios</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <div class="rodape__redes">
+        <a class="js-whats redondo" href="#contato" aria-label="Abrir WhatsApp do Fiob"><svg aria-hidden="true"><use href="#ic-whats"/></svg></a>
+        <a class="js-insta redondo" href="#" aria-label="Abrir Instagram do Fiob" hidden><svg aria-hidden="true"><use href="#ic-insta"/></svg></a>
+      </div>
+    </div>
+    <p class="rodape__fim">© 2026 Fiob</p>
+  </footer>
+
+  <a class="whats-fixo js-whats" href="#contato"><svg aria-hidden="true"><use href="#ic-whats"/></svg>Quero o Fiob</a>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
