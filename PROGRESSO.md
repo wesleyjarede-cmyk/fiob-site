@@ -15,11 +15,11 @@ Pasta do projeto: `C:\Users\e4u\Downloads\fiob-site`
   Seções: abertura · dores (antes × com o Fiob) · sites (filtro Barbearia/Sobrancelha/Unhas + Celular/Computador) ·
   benefícios (carrossel) · **comissões** (painel de fechamento de exemplo) · financeiro · agenda · WhatsApp
   (linha do tempo das mensagens) · equipe (tabela dono × profissional) · segurança · como funciona · dúvidas · contato.
-- **Exemplos fictícios** (unissex) em :  (Arco & Traço, verde sálvia, Instrument Serif) e
-   (Nº7 Esmalteria, cereja, Unbounded). Só demonstração, com aviso "Exemplo fictício" no topo; não são
+- **Exemplos fictícios** (unissex) em `exemplos/`: `sobrancelha/` (Arco & Traço, verde sálvia, Instrument Serif) e
+  `unhas/` (Nº7 Esmalteria, cereja, Unbounded). Só demonstração, com aviso "Exemplo fictício" no topo; não são
   clientes e não estão no sistema. Aparecem na vitrine com o selo "Exemplo".
 - Clientes reais na vitrine (autorizados em 07/12/2026): Junin Corte, DuCorte, GB Barbearia, Mister Gustha.
-- Regras de comissão conferidas no código (): % por profissional em pontos-base,
+- Regras de comissão conferidas no código (`Downloads\fiob\src\services\commission.js`): % por profissional em pontos-base,
   parte calculada na gravação e nunca recalculada, quem recebeu (casa/profissional), fechamento diário/semanal/
   quinzenal/mensal, resultado "casa paga" ou "colaborador repassa", fechamento pode ser desfeito.
 - Testado em 360px, 390px e 1280px: sem rolagem lateral, botões ≥ 44px, sem erros.
