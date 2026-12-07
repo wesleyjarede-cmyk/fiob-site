@@ -432,3 +432,11 @@ svg use { pointer-events: none; }
 .pontos button[aria-current="true"]::before { background: var(--rose-claro); }
 .linha-tempo li::before { border-color: var(--rose-claro); }
 .barras i, .mini--caixa i { background: linear-gradient(90deg, var(--aco), var(--rose-claro)); }
+/* rosé um pouco mais presente (pedido de 07/12/2026) */
+.link-linha::after { background: var(--rose-claro); height: 2px; }
+.lista-ok svg, .dores__depois svg { color: var(--rose-claro); }
+.caso__link { color: var(--rose-claro); }
+.filtro[aria-pressed="true"] { border-color: var(--rose); background: rgba(169, 90, 102, .18); }
+.estado--agora { background: var(--rose); border-color: var(--rose); }
+.mini--horas .ativo { background: var(--rose); border-color: var(--rose); }
+.contato .contato__aviso { color: var(--rose-claro); }
