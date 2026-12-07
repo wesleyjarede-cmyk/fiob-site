@@ -21,7 +21,7 @@
         <path d="M20 170 V10 H76 V34 H42 V170 Z" fill="var(--giz)"/>
         <polygon points="20,10 76,10 76,34 41.6,34" fill="var(--rose)"/>
         <path d="M18 8 L43.5 35.5" stroke="var(--fundo)" stroke-width="3.2"/>
-        <rect x="2" y="70" width="58" height="20" fill="var(--giz)"/>
+        <rect x="2" y="70" width="58" height="20" fill="var(--aco)"/>
         <rect x="92" y="70" width="20" height="100" fill="var(--giz)"/>
         <rect x="92" y="38" width="20" height="20" fill="var(--giz)"/>
         <g fill="none" stroke="var(--giz)" stroke-width="20"><circle cx="178" cy="120" r="40"/><circle cx="294" cy="120" r="40"/></g>
@@ -32,7 +32,7 @@
       <symbol id="ic-seta" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></symbol>
       <symbol id="ic-ok" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
       <symbol id="ic-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M7 7l10 10M17 7L7 17"/></symbol>
-      <symbol id="dobra" viewBox="0 0 56 24"><polygon points="0,0 56,0 56,24 21.6,24" fill="var(--rose)"/></symbol>
+      <symbol id="dobra" viewBox="0 0 56 24"><polygon points="0,0 56,0 56,24 21.6,24" fill="var(--aco)"/></symbol>
     </defs>
   </svg>
 
@@ -48,7 +48,7 @@
         <a href="#whatsapp">WhatsApp</a>
         <a href="#duvidas">Dúvidas</a>
       </nav>
-      <a class="botao botao--rose botao--p js-whats" href="#contato">Quero o Fiob</a>
+      <a class="botao botao--cor botao--p js-whats" href="#contato">Quero o Fiob</a>
     </div>
   </header>
 
@@ -60,7 +60,7 @@
           <h1>Seu negócio de beleza com site próprio, agenda online e caixa organizado.</h1>
           <p class="abertura__lead">Para barbearias, salões, estúdios de sobrancelha e esmalterias. O Fiob monta o site com a sua cara, seus clientes marcam sozinhos, o WhatsApp avisa e as comissões fecham sem calculadora.</p>
           <div class="abertura__acoes">
-            <a class="botao botao--rose js-whats" href="#contato"><svg aria-hidden="true"><use href="#ic-whats"/></svg>Quero o Fiob</a>
+            <a class="botao botao--cor js-whats" href="#contato"><svg aria-hidden="true"><use href="#ic-whats"/></svg>Quero o Fiob</a>
             <a class="link-linha" href="#sites">Ver os sites</a>
           </div>
         </div>
@@ -72,7 +72,7 @@
             <img src="img/clientes/junincorte-computador.webp" width="1280" height="800" alt="">
           </figure>
           <figure class="celular flutua">
-            <img src="img/clientes/exemplo-unhas-celular.webp" width="600" height="1299" alt="">
+            <img src="img/clientes/mistergusta-celular.webp" width="600" height="1299" alt="">
           </figure>
           <svg class="peca peca--1"><use href="#dobra"/></svg>
           <svg class="peca peca--2"><use href="#dobra"/></svg>
@@ -104,6 +104,14 @@
         <div class="palco" aria-roledescription="carrossel" aria-label="Sites de clientes e exemplos">
 
         <ul class="vitrine" data-modo="celular" aria-live="polite">
+          <li class="caso" data-tipo="barbearia">
+            <a href="https://junincorte.fiob.com.br/" target="_blank" rel="noopener">
+              <div class="caso__img canto"><img loading="lazy" src="img/clientes/junincorte-celular.webp" data-celular="img/clientes/junincorte-celular.webp" data-computador="img/clientes/junincorte-computador.webp" width="600" height="1299" alt="Página inicial do site da Junin Corte"></div>
+              <h3>Junin Corte</h3>
+              <p>Preto e azul, desenhos de giz e vídeo do corte na abertura.</p>
+              <span class="caso__link">Abrir o site</span>
+            </a>
+          </li>
           <li class="caso" data-tipo="sobrancelha">
             <a href="exemplos/sobrancelha/index.html" target="_blank" rel="noopener">
               <div class="caso__img canto"><span class="selo">Exemplo</span><img loading="lazy" src="img/clientes/exemplo-sobrancelha-celular.webp" data-celular="img/clientes/exemplo-sobrancelha-celular.webp" data-computador="img/clientes/exemplo-sobrancelha-computador.webp" width="600" height="1299" alt="Exemplo de site para estúdio de sobrancelhas"></div>
@@ -112,19 +120,11 @@
               <span class="caso__link">Ver o exemplo</span>
             </a>
           </li>
-          <li class="caso" data-tipo="unhas">
-            <a href="exemplos/unhas/index.html" target="_blank" rel="noopener">
-              <div class="caso__img canto"><span class="selo">Exemplo</span><img loading="lazy" src="img/clientes/exemplo-unhas-celular.webp" data-celular="img/clientes/exemplo-unhas-celular.webp" data-computador="img/clientes/exemplo-unhas-computador.webp" width="600" height="1299" alt="Exemplo de site para esmalteria"></div>
-              <h3>Nº7 Esmalteria</h3>
-              <p>Esmalteria: cores da semana na entrada e preços à vista.</p>
-              <span class="caso__link">Ver o exemplo</span>
-            </a>
-          </li>
           <li class="caso" data-tipo="barbearia">
-            <a href="https://junincorte.fiob.com.br/" target="_blank" rel="noopener">
-              <div class="caso__img canto"><img loading="lazy" src="img/clientes/junincorte-celular.webp" data-celular="img/clientes/junincorte-celular.webp" data-computador="img/clientes/junincorte-computador.webp" width="600" height="1299" alt="Página inicial do site da Junin Corte"></div>
-              <h3>Junin Corte</h3>
-              <p>Preto e azul, desenhos de giz e vídeo do corte na abertura.</p>
+            <a href="https://mistergusta.fiob.com.br/" target="_blank" rel="noopener">
+              <div class="caso__img canto"><img loading="lazy" src="img/clientes/mistergusta-celular.webp" data-celular="img/clientes/mistergusta-celular.webp" data-computador="img/clientes/mistergusta-computador.webp" width="600" height="1299" alt="Página inicial do site da Mister Gustha"></div>
+              <h3>Mister Gustha</h3>
+              <p>Azul gelo, letra de grafite e os horários livres logo na entrada.</p>
               <span class="caso__link">Abrir o site</span>
             </a>
           </li>
@@ -136,19 +136,19 @@
               <span class="caso__link">Abrir o site</span>
             </a>
           </li>
+          <li class="caso" data-tipo="unhas">
+            <a href="exemplos/unhas/index.html" target="_blank" rel="noopener">
+              <div class="caso__img canto"><span class="selo">Exemplo</span><img loading="lazy" src="img/clientes/exemplo-unhas-celular.webp" data-celular="img/clientes/exemplo-unhas-celular.webp" data-computador="img/clientes/exemplo-unhas-computador.webp" width="600" height="1299" alt="Exemplo de site para esmalteria"></div>
+              <h3>Nº7 Esmalteria</h3>
+              <p>Esmalteria: cores da semana na entrada e preços à vista.</p>
+              <span class="caso__link">Ver o exemplo</span>
+            </a>
+          </li>
           <li class="caso" data-tipo="barbearia">
             <a href="https://gbbarbearia.fiob.com.br/" target="_blank" rel="noopener">
               <div class="caso__img canto"><img loading="lazy" src="img/clientes/gbbarbearia-celular.webp" data-celular="img/clientes/gbbarbearia-celular.webp" data-computador="img/clientes/gbbarbearia-computador.webp" width="600" height="1299" alt="Página inicial do site da GB Barbearia"></div>
               <h3>GB Barbearia</h3>
               <p>Preto e ouro, coroa na logo e botão de agendar em destaque.</p>
-              <span class="caso__link">Abrir o site</span>
-            </a>
-          </li>
-          <li class="caso" data-tipo="barbearia">
-            <a href="https://mistergusta.fiob.com.br/" target="_blank" rel="noopener">
-              <div class="caso__img canto"><img loading="lazy" src="img/clientes/mistergusta-celular.webp" data-celular="img/clientes/mistergusta-celular.webp" data-computador="img/clientes/mistergusta-computador.webp" width="600" height="1299" alt="Página inicial do site da Mister Gustha"></div>
-              <h3>Mister Gustha</h3>
-              <p>Azul gelo, letra de grafite e os horários livres logo na entrada.</p>
               <span class="caso__link">Abrir o site</span>
             </a>
           </li>
@@ -480,7 +480,7 @@
       <svg class="peca peca--c2" aria-hidden="true"><use href="#dobra"/></svg>
       <h2 id="t-contato">Quer o Fiob no seu negócio?</h2>
       <p>Chame no WhatsApp. A gente mostra o sistema funcionando com os seus serviços.</p>
-      <a class="botao botao--rose botao--g js-whats" href="#contato"><svg aria-hidden="true"><use href="#ic-whats"/></svg>Chamar no WhatsApp</a>
+      <a class="botao botao--cor botao--g js-whats" href="#contato"><svg aria-hidden="true"><use href="#ic-whats"/></svg>Chamar no WhatsApp</a>
       <p class="contato__aviso" hidden>O número do WhatsApp ainda não foi configurado.</p>
     </section>
   </main>

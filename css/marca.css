@@ -22,8 +22,10 @@
   --linha: #2A2A2E;        /* bordas finas */
   --giz: #F4F1F0;          /* texto principal (o branco da logo) */
   --cinza: #A3A0A2;        /* texto de apoio */
-  --rose: #A95A66;         /* rosé queimado: a dobra do f */
-  --rose-claro: #DB9AA4;   /* rosé para textos pequenos no escuro */
+  --rose: #A95A66;         /* rosé queimado: só a dobra (ponta) do f */
+  --rose-claro: #DB9AA4;   /* rosé claro (reserva) */
+  --aco: #3F6E8C;          /* azul aço: traço do f e cor de destaque do site */
+  --aco-claro: #8FB3CC;    /* azul aço para textos pequenos no escuro */
   --whats: #25D366;
 
   --fonte: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
