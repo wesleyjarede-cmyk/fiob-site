@@ -420,3 +420,15 @@ svg use { pointer-events: none; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* ---------- Rosé da marca (ponta do f) ao lado do azul aço — 07/12/2026 ----------
+   Azul: botões, marcações e barras. Rosé: dobras, números, iniciais e indicadores. */
+.peca { color: var(--aco); }
+.peca--1, .peca--c1 { color: var(--rose); }
+.peca--3 { color: var(--rose-claro); }
+.painel::before { background: var(--rose); }
+.passos__n { color: var(--rose-claro); }
+.mini--equipe i, .painel__nome i, .agenda i { background: var(--rose); }
+.pontos button[aria-current="true"]::before { background: var(--rose-claro); }
+.linha-tempo li::before { border-color: var(--rose-claro); }
+.barras i, .mini--caixa i { background: linear-gradient(90deg, var(--aco), var(--rose-claro)); }
