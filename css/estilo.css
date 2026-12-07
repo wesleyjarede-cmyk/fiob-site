@@ -440,3 +440,52 @@ svg use { pointer-events: none; }
 .estado--agora { background: var(--rose); border-color: var(--rose); }
 .mini--horas .ativo { background: var(--rose); border-color: var(--rose); }
 .contato .contato__aviso { color: var(--rose-claro); }
+
+/* ---------- Tópicos da abertura ---------- */
+.chips { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 10px; max-width: 34rem; }
+.chips li { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px 8px 10px; border: 1px solid var(--linha); border-radius: 999px; background: rgba(255,255,255,.03); font-size: .95rem; color: var(--giz); }
+.chips svg { width: 18px; height: 18px; color: var(--rose-claro); flex: none; }
+.chips li:nth-child(even) svg { color: var(--aco-claro); }
+
+/* ---------- Animações (só com JavaScript e sem "reduzir movimento") ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  .anima .surge { opacity: 0; transform: translateY(26px); transition: opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1); transition-delay: calc(var(--i, 0) * 90ms); }
+  .anima .surge.visto { opacity: 1; transform: none; }
+
+  /* título da abertura palavra por palavra */
+  .anima .js-palavras .p { display: inline-block; opacity: 0; transform: translateY(.5em); animation: palavra .8s cubic-bezier(.2,.7,.2,1) forwards; animation-delay: calc(var(--i) * 70ms + 150ms); }
+  @keyframes palavra { to { opacity: 1; transform: none; } }
+
+  /* ✓ que se desenham */
+  .anima .visto svg use[href="#ic-ok"], .anima .chips svg use { stroke-dasharray: 24; stroke-dashoffset: 24; animation: risca .6s ease-out forwards; animation-delay: calc(var(--i, 0) * 90ms + 300ms); }
+  .anima .chips li { opacity: 0; transform: scale(.9); animation: aparece .5s cubic-bezier(.2,.7,.2,1) forwards; animation-delay: calc(var(--i) * 110ms + 700ms); }
+  @keyframes risca { to { stroke-dashoffset: 0; } }
+  @keyframes aparece { to { opacity: 1; transform: none; } }
+
+  /* antes/depois: o problema é riscado */
+  .anima .dores__antes .txt { background-image: linear-gradient(var(--cinza), var(--cinza)); background-repeat: no-repeat; background-size: 0 1px; background-position: 0 55%; }
+  .anima .visto .dores__antes .txt { transition: background-size .7s ease .5s; background-size: 100% 1px; }
+
+  /* barras crescem */
+  .anima .barras i, .anima .mini--caixa i { width: 0; transition: width 1.1s cubic-bezier(.2,.7,.2,1) .3s; }
+  .anima .visto .barras i, .anima .visto.mini--caixa i, .anima .visto .mini--caixa i { width: var(--w); }
+
+  /* linha do tempo do WhatsApp se preenche */
+  .anima .linha-tempo::after { content: ""; position: absolute; left: 0; top: 7px; height: 2px; width: 0; background: linear-gradient(90deg, var(--aco-claro), var(--rose-claro)); transition: width 1.6s ease .2s; }
+  .anima .linha-tempo.visto::after { width: 100%; }
+
+  /* "Em atendimento" pulsa */
+  .estado--agora { animation: pulso 2.2s ease-in-out infinite; }
+  @keyframes pulso { 0%, 100% { box-shadow: 0 0 0 0 rgba(169, 90, 102, .55); } 60% { box-shadow: 0 0 0 8px rgba(169, 90, 102, 0); } }
+
+  /* botões principais com brilho passando */
+  .botao--cor { position: relative; overflow: hidden; }
+  .botao--cor::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 30%, rgba(255,255,255,.28) 50%, transparent 70%); transform: translateX(-120%); animation: brilho 4.5s ease-in-out infinite 2s; }
+  @keyframes brilho { 0%, 70% { transform: translateX(-120%); } 100% { transform: translateX(120%); } }
+
+  /* cartões levantam ao passar o mouse */
+  .card, .seguranca__lista li, .dores__lista li { transition: transform .25s ease, border-color .25s ease; }
+  .card:hover, .seguranca__lista li:hover, .dores__lista li:hover { transform: translateY(-4px); border-color: rgba(219, 154, 164, .45); }
+}
+@media (max-width: 1060px) { .linha-tempo::after { display: none; } }
+@media (max-width: 640px) { .peca--c1 { left: 5%; top: 5%; width: 46px; height: 20px; } .peca--c2 { right: 5%; bottom: 5%; } }

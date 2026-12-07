@@ -12,6 +12,7 @@
   <link rel="preload" href="fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/marca.css">
   <link rel="stylesheet" href="css/estilo.css">
+  <script>if (window.matchMedia && matchMedia("(prefers-reduced-motion: no-preference)").matches && "IntersectionObserver" in window) document.documentElement.classList.add("anima");</script>
 </head>
 <body>
   <!-- desenhos usados várias vezes -->
@@ -57,8 +58,14 @@
     <section class="abertura">
       <div class="abertura__in">
         <div class="abertura__texto">
-          <h1>Seu negócio de beleza com site próprio, agenda online e caixa organizado.</h1>
-          <p class="abertura__lead">Para barbearias, salões, estúdios de sobrancelha e esmalterias. O Fiob monta o site com a sua cara, seus clientes marcam sozinhos, o WhatsApp avisa e as comissões fecham sem calculadora.</p>
+          <h1 class="js-palavras">Site próprio, agenda online e caixa organizado.</h1>
+          <p class="abertura__lead">Para barbearias, salões, sobrancelha e unhas.</p>
+          <ul class="chips">
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg>Site com a sua cara</li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg>Cliente marca sozinho</li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg>WhatsApp avisa</li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg>Comissão sem calculadora</li>
+          </ul>
           <div class="abertura__acoes">
             <a class="botao botao--cor js-whats" href="#contato"><svg aria-hidden="true"><use href="#ic-whats"/></svg>Quero o Fiob</a>
             <a class="link-linha" href="#sites">Ver os sites</a>
@@ -86,7 +93,7 @@
       <div class="clientes__in">
         <div class="clientes__cab">
           <h2 id="t-clientes">Um site com a cara de cada negócio.</h2>
-          <p>Barbearia, sobrancelha ou unhas: o sistema é o mesmo, o visual é feito sob medida. Os marcados como exemplo são demonstrações criadas pelo Fiob.</p>
+          <p>Mesmo sistema, visual sob medida. Os marcados como “exemplo” são demonstrações.</p>
           <div class="clientes__controles">
           <div class="filtros" role="group" aria-label="Filtrar por tipo de negócio">
             <button type="button" class="filtro" data-tipo="todos" aria-pressed="true">Todos</button>
@@ -165,23 +172,23 @@
     <!-- DORES -->
     <section class="secao dores" aria-labelledby="t-dores">
       <div class="dores__in">
-        <h2 id="t-dores">Se o seu dia é assim, o Fiob foi feito para você.</h2>
+        <h2 id="t-dores">Antes e depois do Fiob.</h2>
         <ul class="dores__lista">
           <li>
-            <p class="dores__antes"><svg aria-hidden="true"><use href="#ic-x"/></svg>Você passa o dia respondendo “tem horário hoje?” no WhatsApp, entre um atendimento e outro.</p>
-            <p class="dores__depois"><svg aria-hidden="true"><use href="#ic-ok"/></svg>O cliente vê os horários livres no seu site e marca sozinho, a qualquer hora.</p>
+            <p class="dores__antes"><svg aria-hidden="true"><use href="#ic-x"/></svg><span class="txt">Responder “tem horário?” o dia todo</span></p>
+            <p class="dores__depois"><svg aria-hidden="true"><use href="#ic-ok"/></svg>O cliente marca sozinho pelo site</p>
           </li>
           <li>
-            <p class="dores__antes"><svg aria-hidden="true"><use href="#ic-x"/></svg>O cliente esquece, não avisa e a cadeira fica vazia.</p>
-            <p class="dores__depois"><svg aria-hidden="true"><use href="#ic-ok"/></svg>Lembrete automático no WhatsApp 24 horas e 2 horas antes, com link para remarcar.</p>
+            <p class="dores__antes"><svg aria-hidden="true"><use href="#ic-x"/></svg><span class="txt">Cliente esquece e a cadeira fica vazia</span></p>
+            <p class="dores__depois"><svg aria-hidden="true"><use href="#ic-ok"/></svg>Lembrete no WhatsApp 24h e 2h antes</p>
           </li>
           <li>
-            <p class="dores__antes"><svg aria-hidden="true"><use href="#ic-x"/></svg>No fim da semana, a comissão vira conta na calculadora e discussão sobre quem ficou com o Pix.</p>
-            <p class="dores__depois"><svg aria-hidden="true"><use href="#ic-ok"/></svg>Cada pagamento já calcula a parte do profissional e registra com quem o dinheiro ficou.</p>
+            <p class="dores__antes"><svg aria-hidden="true"><use href="#ic-x"/></svg><span class="txt">Comissão na calculadora e briga pelo Pix</span></p>
+            <p class="dores__depois"><svg aria-hidden="true"><use href="#ic-ok"/></svg>Comissão calculada a cada pagamento</p>
           </li>
           <li>
-            <p class="dores__antes"><svg aria-hidden="true"><use href="#ic-x"/></svg>O caixa fica no caderno e você não sabe quanto entrou no mês.</p>
-            <p class="dores__depois"><svg aria-hidden="true"><use href="#ic-ok"/></svg>Entradas por Pix, cartão e dinheiro, despesas e relatórios num painel só.</p>
+            <p class="dores__antes"><svg aria-hidden="true"><use href="#ic-x"/></svg><span class="txt">Caixa no caderno</span></p>
+            <p class="dores__depois"><svg aria-hidden="true"><use href="#ic-ok"/></svg>Pix, cartão, dinheiro e despesas num painel</p>
           </li>
         </ul>
       </div>
@@ -191,8 +198,8 @@
     <section class="secao beneficios" id="beneficios" aria-labelledby="t-beneficios">
       <div class="beneficios__cab">
         <div>
-          <h2 id="t-beneficios">Tudo o que o seu negócio precisa, sem planilha e sem caderno.</h2>
-          <p>Do primeiro clique do cliente até o fechamento das comissões.</p>
+          <h2 id="t-beneficios">Tudo num lugar só.</h2>
+          <p>Do agendamento ao fechamento.</p>
         </div>
         <div class="setas">
           <button type="button" class="seta js-ant" aria-label="Benefício anterior"><svg aria-hidden="true"><use href="#ic-seta"/></svg></button>
@@ -207,21 +214,21 @@
             <span class="mini__cores"><i style="background:#C9A227"></i><i style="background:#5B6849"></i><i style="background:#B3123F"></i><i style="background:#F4F1F0"></i></span>
           </div>
           <h3>Site com a sua marca</h3>
-          <p>Logo, cores, fontes, fotos e vídeo do seu negócio. Endereço próprio e QR code para imprimir no balcão.</p>
+          <p>Logo, cores, fotos e vídeo. Endereço próprio e QR code.</p>
         </li>
         <li class="card">
           <div class="mini mini--horas" aria-hidden="true">
             <span>09:00</span><span>09:45</span><span class="ativo">10:30</span><span>11:15</span><span>14:00</span><span>15:30</span>
           </div>
           <h3>O cliente marca sozinho</h3>
-          <p>Sem baixar aplicativo e sem criar senha. Só aparecem horários livres de verdade, respeitando pausas e folgas.</p>
+          <p>Sem aplicativo e sem senha. Só horários livres de verdade.</p>
         </li>
         <li class="card">
           <div class="mini mini--zap" aria-hidden="true">
             <span class="balao">Lembrete: seu horário é amanhã às 10:30. Para remarcar, use o link.</span>
           </div>
           <h3>Avisos no WhatsApp</h3>
-          <p>Confirmação na hora, lembretes 24h e 2h antes e aviso de remarcação. Cada profissional recebe os horários dele.</p>
+          <p>Confirmação, lembretes 24h e 2h antes e remarcação.</p>
         </li>
         <li class="card">
           <div class="mini mini--equipe" aria-hidden="true">
@@ -229,7 +236,7 @@
             <span><i>B</i>Bruno · 45% <em>R$ 538,50</em></span>
           </div>
           <h3>Comissão sem calculadora</h3>
-          <p>Porcentagem de cada profissional, parte calculada a cada pagamento e fechamento que diz quem paga quem.</p>
+          <p>Calculada a cada pagamento. O fechamento diz quem paga quem.</p>
         </li>
         <li class="card">
           <div class="mini mini--caixa" aria-hidden="true">
@@ -238,15 +245,15 @@
             <span><b>Dinheiro</b><i style="--w:30%"></i></span>
           </div>
           <h3>Caixa organizado</h3>
-          <p>Cada atendimento concluído entra no financeiro, com despesas, estoque e relatórios em PDF e planilha.</p>
+          <p>Despesas, estoque e relatórios em PDF e planilha.</p>
         </li>
         <li class="card">
           <div class="mini mini--ia" aria-hidden="true">
             <span class="balao balao--eu">Quanto entrou hoje?</span>
             <span class="balao">Vou consultar o sistema e te mando o resumo do dia.</span>
           </div>
-          <h3>Pergunte ao sistema pelo WhatsApp</h3>
-          <p>Recurso extra para o dono e a equipe: consulte agenda e faturamento por mensagem. Ações só acontecem depois do seu SIM.</p>
+          <h3>Pergunte pelo WhatsApp</h3>
+          <p>Extra para dono e equipe. Ações só depois do seu SIM.</p>
         </li>
       </ul>
     </section>
@@ -255,15 +262,15 @@
     <section class="secao recurso" id="comissoes" aria-labelledby="t-comissoes">
       <div class="recurso__in">
         <div class="recurso__texto">
-          <h2 id="t-comissoes">Comissão certa, sem conta de cabeça e sem briga.</h2>
-          <p class="recurso__lead">Você define a porcentagem de cada profissional. A cada pagamento registrado, o Fiob calcula a parte dele e anota com quem o dinheiro ficou.</p>
+          <h2 id="t-comissoes">Comissão certa, sem briga.</h2>
+          <p class="recurso__lead">Você define a porcentagem. O Fiob faz a conta.</p>
           <ul class="lista-ok">
-            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Porcentagem por profissional</b>, até com vírgula, como 42,5%.</span></li>
-            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Calculada na hora do pagamento.</b> Se você mudar a porcentagem depois, o que já foi pago não muda.</span></li>
-            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Sabe com quem ficou o dinheiro:</b> Pix na chave do profissional ou dinheiro no caixa da casa.</span></li>
-            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Fechamento diário, semanal, quinzenal ou mensal</b>, mostrando se a casa paga ao profissional ou se ele repassa à casa.</span></li>
-            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Reembolso e cancelamento ajustam a comissão sozinhos.</b> Um fechamento pode ser desfeito, com o motivo registrado.</span></li>
-            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Cada profissional vê só a comissão dele</b>, no painel ou no resumo do WhatsApp.</span></li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Porcentagem por profissional</b> (até 42,5%)</span></li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Calculada no pagamento</b>: mudar depois não altera o passado</span></li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Pix com o profissional ou no caixa</b>: fica anotado</span></li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Fechamento</b> diário, semanal, quinzenal ou mensal</span></li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Reembolso e cancelamento</b> ajustam sozinhos</span></li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Cada um vê só a própria comissão</b></span></li>
           </ul>
         </div>
 
@@ -296,15 +303,15 @@
     <section class="secao recurso recurso--inverso" id="financeiro" aria-labelledby="t-financeiro">
       <div class="recurso__in">
         <div class="recurso__texto">
-          <h2 id="t-financeiro">Você sabe quanto entrou hoje, na semana e no mês.</h2>
-          <p class="recurso__lead">Ao concluir um atendimento, você marca como foi pago. O Fiob soma, separa e organiza o resto.</p>
+          <h2 id="t-financeiro">Quanto entrou hoje, na semana e no mês.</h2>
+          <p class="recurso__lead">Marcou como foi pago, o Fiob organiza o resto.</p>
           <ul class="lista-ok">
-            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Entradas por Pix, cartão e dinheiro</b>, por dia, semana e mês.</span></li>
-            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Despesas por categoria:</b> aluguel, produtos, manutenção, marketing e outras.</span></li>
-            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Produtos e estoque</b> com aviso quando um item está acabando.</span></li>
-            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Pacotes e planos</b>: quem tem pacote vê o horário sair pelo pacote.</span></li>
-            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Relatórios em PDF e planilha</b> para guardar ou mandar ao contador.</span></li>
-            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Nada é apagado:</b> toda correção fica registrada, com quem fez e quando.</span></li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Pix, cartão e dinheiro</b> separados</span></li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Despesas</b> por categoria</span></li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Estoque</b> com aviso de produto acabando</span></li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Pacotes e planos</b></span></li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Relatórios</b> em PDF e planilha</span></li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Nada é apagado</b>: toda correção fica registrada</span></li>
           </ul>
         </div>
 
@@ -326,13 +333,13 @@
     <section class="secao recurso" id="agenda" aria-labelledby="t-agenda">
       <div class="recurso__in">
         <div class="recurso__texto">
-          <h2 id="t-agenda">Uma agenda só, separada por profissional.</h2>
-          <p class="recurso__lead">Horários do site, do WhatsApp e do balcão caem no mesmo lugar. Ninguém marca em cima de ninguém.</p>
+          <h2 id="t-agenda">Uma agenda, separada por profissional.</h2>
+          <p class="recurso__lead">Site, WhatsApp e balcão no mesmo lugar.</p>
           <ul class="lista-ok">
-            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Respeita expediente, pausas, folgas e bloqueios</b> de cada profissional.</span></li>
-            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Você decide</b> a antecedência mínima e até quantos dias à frente dá para marcar.</span></li>
-            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Andamento de cada atendimento:</b> agendado, confirmado, em atendimento, concluído ou não compareceu.</span></li>
-            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Um ou mais serviços</b> no mesmo horário, com duração e preço somados.</span></li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Expediente, pausas, folgas</b> e bloqueios</span></li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Você escolhe</b> antecedência e limite de dias</span></li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Andamento</b>: agendado, confirmado, em atendimento, concluído</span></li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Vários serviços</b> no mesmo horário</span></li>
           </ul>
         </div>
 
@@ -353,23 +360,23 @@
     <section class="secao zap" id="whatsapp" aria-labelledby="t-zap">
       <div class="zap__in">
         <h2 id="t-zap">O WhatsApp trabalha por você.</h2>
-        <p class="zap__lead">Mensagens automáticas saem do número do seu próprio negócio, só para atendimento, nunca propaganda em massa.</p>
+        <p class="zap__lead">Do número do seu negócio. Só atendimento, nunca propaganda.</p>
         <ol class="linha-tempo">
-          <li><b>Confirmação</b><span>Assim que o cliente marca, com o link da reserva.</span></li>
-          <li><b>Lembrete 24h antes</b><span>Com o link para remarcar ou cancelar.</span></li>
-          <li><b>Lembrete 2h antes</b><span>Para o cliente não esquecer de sair de casa.</span></li>
-          <li><b>Novo horário</b><span>Cada profissional recebe os agendamentos dele.</span></li>
-          <li><b>Resumo do dia</b><span>De manhã, para o dono e para cada profissional.</span></li>
-          <li><b>Fechar o dia</b><span>Pergunta como foi pago o que ficou sem registro.</span></li>
+          <li><b>Confirmação</b><span>Na hora, com o link</span></li>
+          <li><b>Lembrete 24h antes</b><span>Com link para remarcar</span></li>
+          <li><b>Lembrete 2h antes</b><span>Para não esquecer</span></li>
+          <li><b>Novo horário</b><span>Aviso ao profissional</span></li>
+          <li><b>Resumo do dia</b><span>De manhã, para a equipe</span></li>
+          <li><b>Fechar o dia</b><span>Cobra o que ficou sem registro</span></li>
         </ol>
         <div class="zap__extra">
           <div>
-            <h3>Menu automático para o cliente</h3>
-            <p>O cliente digita números para marcar, consultar, remarcar ou cancelar, com as mesmas regras do site.</p>
+            <h3>Menu para o cliente</h3>
+            <p>Marcar, consultar, remarcar ou cancelar por números.</p>
           </div>
           <div>
-            <h3>IA para o dono e a equipe</h3>
-            <p>Recurso extra: pergunte quanto entrou ou como está a agenda. Cada pessoa vê só o que pode ver no painel.</p>
+            <h3>IA para dono e equipe</h3>
+            <p>Extra: pergunte o faturamento ou a agenda.</p>
           </div>
         </div>
       </div>
@@ -380,7 +387,7 @@
       <div class="equipe__in">
         <div>
           <h2 id="t-equipe">Cada um vê o que precisa ver.</h2>
-          <p class="recurso__lead">Cada profissional tem acesso próprio. O faturamento do negócio fica com o dono.</p>
+          <p class="recurso__lead">Acesso próprio para cada profissional.</p>
         </div>
         <div class="tabela-rolar">
           <table class="tabela">
@@ -402,10 +409,10 @@
     <section class="secao seguranca" aria-labelledby="t-seguranca">
       <h2 id="t-seguranca">Seus dados guardados com cuidado.</h2>
       <ul class="seguranca__lista">
-        <li><b>Dados separados</b><span>Cada negócio tem os seus, sem misturar com ninguém.</span></li>
-        <li><b>Senha e código</b><span>O dono entra com senha e um código enviado por e-mail.</span></li>
-        <li><b>Cópia todos os dias</b><span>Cópia de segurança diária de tudo.</span></li>
-        <li><b>Suporte com permissão</b><span>A equipe Fiob só acessa com a sua autorização, por 24 horas.</span></li>
+        <li><b>Dados separados</b><span>Cada negócio com os seus</span></li>
+        <li><b>Senha e código</b><span>Código por e-mail para o dono</span></li>
+        <li><b>Cópia todos os dias</b><span>Cópia de segurança diária</span></li>
+        <li><b>Suporte com permissão</b><span>Só com sua autorização, por 24h</span></li>
       </ul>
     </section>
 
@@ -416,17 +423,17 @@
         <li>
           <span class="passos__n">1</span>
           <h3>A gente conversa</h3>
-          <p>Pelo WhatsApp, mostramos o sistema com os seus serviços, apresentamos os planos e tiramos as dúvidas.</p>
+          <p>Pelo WhatsApp, com os seus serviços.</p>
         </li>
         <li>
           <span class="passos__n">2</span>
-          <h3>A equipe Fiob monta o seu site</h3>
-          <p>Com a sua logo, as suas cores e as suas fotos. Você confere e pede os ajustes.</p>
+          <h3>Montamos o seu site</h3>
+          <p>Sua logo, cores e fotos. Você aprova.</p>
         </li>
         <li>
           <span class="passos__n">3</span>
-          <h3>Seus clientes já podem marcar</h3>
-          <p>Você recebe o endereço e o QR code. Serviços, preços e horários você mesmo muda no painel, na hora.</p>
+          <h3>Clientes já marcam</h3>
+          <p>Endereço e QR code. Preços e horários você muda no painel.</p>
         </li>
       </ol>
     </section>
@@ -437,39 +444,39 @@
       <div class="duvidas__lista">
         <details>
           <summary>Preciso instalar alguma coisa?</summary>
-          <p>Não. O Fiob funciona no navegador do computador e do celular. O cliente agenda pela página do seu negócio, sem baixar aplicativo e sem criar senha.</p>
+          <p>Não. Funciona no navegador do celular e do computador. O cliente não precisa de app nem senha.</p>
         </details>
         <details>
           <summary>Serve para salão, sobrancelha e unhas?</summary>
-          <p>O Fiob nasceu em barbearias e serve para negócios de beleza que trabalham com hora marcada e profissionais com agenda própria. Na conversa a gente confere se atende o seu caso.</p>
+          <p>Sim, para negócios com hora marcada e agenda por profissional. Na conversa a gente confere o seu caso.</p>
         </details>
         <details>
           <summary>Cada profissional pode ter uma porcentagem diferente?</summary>
-          <p>Sim. Cada profissional tem a própria porcentagem, e o fechamento pode ser diário, semanal, quinzenal ou mensal.</p>
+          <p>Sim. E o fechamento pode ser diário, semanal, quinzenal ou mensal.</p>
         </details>
         <details>
           <summary>E quando o cliente paga o Pix direto para o profissional?</summary>
-          <p>Você registra que o dinheiro ficou com ele. No fechamento, o Fiob desconta isso da comissão e mostra se a casa ainda paga ou se o profissional repassa a diferença.</p>
+          <p>Você registra que ficou com ele. No fechamento o Fiob desconta e mostra quem paga a diferença.</p>
         </details>
         <details>
           <summary>Eu mesmo mudo a aparência do site?</summary>
-          <p>A equipe Fiob monta e ajusta a aparência com você: logo, cores, fotos e estilo. Serviços, preços e horários você atualiza no painel, e o site muda na hora.</p>
+          <p>A aparência a equipe Fiob ajusta com você. Serviços, preços e horários você muda no painel, na hora.</p>
         </details>
         <details>
           <summary>O Fiob recebe os pagamentos dos clientes?</summary>
-          <p>Não. O cliente paga no seu negócio, como já paga hoje. No painel você registra como foi pago (Pix, dinheiro ou cartão), e isso alimenta o financeiro, a comissão e os relatórios.</p>
+          <p>Não. O cliente paga no seu negócio, como hoje. Você só registra como foi pago.</p>
         </details>
         <details>
           <summary>A IA do WhatsApp conversa com os meus clientes?</summary>
-          <p>Não. A IA é um recurso extra para o dono e a equipe consultarem o negócio. Os clientes usam um menu automático por números para marcar, remarcar ou cancelar.</p>
+          <p>Não. A IA é só para dono e equipe. Os clientes usam um menu por números.</p>
         </details>
         <details>
           <summary>O WhatsApp é a integração oficial?</summary>
-          <p>Não. O Fiob conecta o número do seu negócio como um aparelho, igual ao WhatsApp Web. As mensagens dependem dessa conexão e podem atrasar; o painel mostra a situação dos envios.</p>
+          <p>Não. Conecta como o WhatsApp Web. As mensagens podem atrasar; o painel mostra a situação dos envios.</p>
         </details>
         <details>
           <summary>Quanto custa?</summary>
-          <p>Chame a gente no WhatsApp para conhecer os planos e ver qual combina com o tamanho da sua equipe.</p>
+          <p>Chame no WhatsApp para ver os planos.</p>
         </details>
       </div>
     </section>
@@ -479,7 +486,7 @@
       <svg class="peca peca--c1" aria-hidden="true"><use href="#dobra"/></svg>
       <svg class="peca peca--c2" aria-hidden="true"><use href="#dobra"/></svg>
       <h2 id="t-contato">Quer o Fiob no seu negócio?</h2>
-      <p>Chame no WhatsApp. A gente mostra o sistema funcionando com os seus serviços.</p>
+      <p>Veja o sistema funcionando com os seus serviços.</p>
       <a class="botao botao--cor botao--g js-whats" href="#contato"><svg aria-hidden="true"><use href="#ic-whats"/></svg>Chamar no WhatsApp</a>
       <p class="contato__aviso" hidden>O número do WhatsApp ainda não foi configurado.</p>
     </section>
@@ -511,5 +518,6 @@
 
   <script src="js/config.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/anima.js"></script>
 </body>
 </html>
