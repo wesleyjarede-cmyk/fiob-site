@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nº7 Esmalteria (exemplo Fiob)</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<style>
+@font-face { font-family: "Unbounded"; src: url("../fontes/unbounded-latin-wght-normal.woff2") format("woff2"); font-weight: 200 900; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("../fontes/inter-latin-wght-normal.woff2") format("woff2"); font-weight: 300 800; font-display: swap; }
+:root { --fundo: #FFF7F4; --tinta: #1C1A1F; --cereja: #B3123F; --apoio: #6E6670; --linha: #EADDD8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fundo); color: var(--tinta); font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.6; }
+a { color: inherit; }
+.aviso { background: var(--tinta); color: #fff; text-align: center; font-size: 12.5px; padding: 7px 12px; }
+.aviso a { color: #FFB3C6; }
+header { display: flex; align-items: center; justify-content: space-between; padding: 16px 5vw; }
+.marca { font-family: Unbounded, sans-serif; font-weight: 700; font-size: 20px; text-decoration: none; letter-spacing: -.02em; }
+.marca b { color: var(--cereja); }
+nav { display: flex; gap: 26px; font-size: 14px; color: var(--apoio); }
+nav a { text-decoration: none; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 26px; border-radius: 14px; background: var(--cereja); color: #fff; text-decoration: none; font-weight: 700; font-size: 15px; }
+.btn--escuro { background: var(--tinta); }
+.abertura { display: grid; grid-template-columns: 1.05fr 1fr; gap: 4vw; align-items: center; padding: 26px 5vw 56px; min-height: 560px; }
+h1 { font-family: Unbounded, sans-serif; font-weight: 800; font-size: clamp(40px, 5.6vw, 80px); line-height: .95; letter-spacing: -.045em; margin: 0; }
+h1 span { color: var(--cereja); }
+.lead { margin: 22px 0 28px; color: var(--apoio); font-size: 18px; max-width: 36ch; }
+.acoes { display: flex; flex-wrap: wrap; gap: 12px; }
+.agora { margin-top: 20px; font-size: 14px; color: var(--apoio); display: flex; align-items: center; gap: 8px; }
+.agora i { width: 8px; height: 8px; border-radius: 50%; background: #2FA35A; }
+.cores { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.cor { aspect-ratio: 1 / 1.55; border-radius: 999px 999px 18px 18px; position: relative; box-shadow: inset -10px 0 0 rgba(0, 0, 0, .08); }
+.cor::after { content: ""; position: absolute; left: 22%; top: 12%; width: 16%; height: 34%; border-radius: 999px; background: rgba(255, 255, 255, .38); }
+.cor:nth-child(even) { transform: translateY(28px); }
+.legenda { grid-column: 1 / -1; margin-top: 36px; font-size: 13px; color: var(--apoio); text-align: right; }
+.faixa { background: var(--tinta); color: #fff; display: flex; flex-wrap: wrap; }
+.faixa div { flex: 1 1 33%; padding: 18px 5vw; font-size: 14px; color: #C9C2CB; }
+.faixa b { display: block; color: #fff; font-size: 16px; }
+section { padding: 70px 5vw; }
+h2 { font-family: Unbounded, sans-serif; font-weight: 700; font-size: clamp(28px, 3.4vw, 44px); letter-spacing: -.04em; line-height: 1; margin: 0 0 30px; }
+.servicos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.servico { background: #fff; border: 1px solid var(--linha); border-radius: 20px; padding: 22px; }
+.servico b { display: block; font-size: 17px; }
+.servico small { color: var(--apoio); }
+.servico p { margin: 14px 0 0; font-family: Unbounded, sans-serif; font-weight: 700; font-size: 22px; color: var(--cereja); }
+.equipe { display: flex; flex-wrap: wrap; gap: 14px; }
+.pessoa { display: flex; align-items: center; gap: 14px; background: #fff; border: 1px solid var(--linha); border-radius: 999px; padding: 8px 22px 8px 8px; }
+.pessoa i { display: grid; place-items: center; width: 50px; height: 50px; border-radius: 50%; color: #fff; font-style: normal; font-family: Unbounded, sans-serif; font-weight: 700; }
+.pessoa small { display: block; color: var(--apoio); font-size: 13px; line-height: 1.2; }
+footer { padding: 40px 5vw 60px; color: var(--apoio); font-size: 14px; border-top: 1px solid var(--linha); }
+@media (max-width: 760px) {
+  nav { display: none; }
+  header { padding: 12px 20px; }
+  .abertura { grid-template-columns: 1fr; padding: 4px 20px 40px; gap: 24px; min-height: 0; }
+  .cores { order: -1; gap: 10px; }
+  .cor:nth-child(even) { transform: translateY(16px); }
+  .legenda { margin-top: 18px; }
+  .lead { font-size: 16px; margin: 14px 0 22px; }
+  .acoes .btn { flex: 1; padding: 0 14px; white-space: nowrap; }
+  .faixa div { padding: 14px 20px; flex-basis: 50%; }
+  section { padding: 50px 20px; }
+  .servicos { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<div class="aviso">Exemplo fictício criado pelo Fiob. <a href="../../index.html#clientes">Voltar ao site do Fiob</a></div>
+<header>
+  <a class="marca" href="#">Nº<b>7</b> esmalteria</a>
+  <nav><a href="#servicos">Serviços</a><a href="#equipe">Manicures</a><a href="#onde">Endereço</a></nav>
+  <a class="btn btn--escuro" href="#servicos">Agendar</a>
+</header>
+
+<div class="abertura">
+  <div>
+    <h1>Unha feita, <span>agenda</span> livre.</h1>
+    <p class="lead">Manicure, pedicure, alongamento em gel e esmaltação em gel. Escolha a cor e o horário pelo celular.</p>
+    <div class="acoes"><a class="btn" href="#servicos">Agendar horário</a><a class="btn btn--escuro" href="#servicos">Ver preços</a></div>
+    <p class="agora"><i></i>Aberto agora · até 20h</p>
+  </div>
+  <div class="cores" aria-hidden="true">
+    <div class="cor" style="background:#B3123F"></div>
+    <div class="cor" style="background:#E9B7A8"></div>
+    <div class="cor" style="background:#1C1A1F"></div>
+    <div class="cor" style="background:#F26B5B"></div>
+    <div class="cor" style="background:#7A2E5C"></div>
+    <div class="cor" style="background:#F4D9CF"></div>
+    <div class="cor" style="background:#3C5A8A"></div>
+    <div class="cor" style="background:#C9A46A"></div>
+    <p class="legenda">Cores da semana</p>
+  </div>
+</div>
+
+<div class="faixa">
+  <div>Segunda a sexta<b>9h às 20h</b></div>
+  <div>Sábado<b>8h às 16h</b></div>
+  <div>Domingo<b>Fechado</b></div>
+</div>
+
+<section id="servicos">
+  <h2>Serviços</h2>
+  <div class="servicos">
+    <div class="servico"><b>Manicure</b><small>45 min</small><p>R$ 35</p></div>
+    <div class="servico"><b>Pedicure</b><small>50 min</small><p>R$ 40</p></div>
+    <div class="servico"><b>Pé e mão</b><small>1h30</small><p>R$ 70</p></div>
+    <div class="servico"><b>Esmaltação em gel</b><small>1h</small><p>R$ 80</p></div>
+    <div class="servico"><b>Alongamento em gel</b><small>2h</small><p>R$ 160</p></div>
+    <div class="servico"><b>Manutenção do alongamento</b><small>1h30</small><p>R$ 110</p></div>
+  </div>
+</section>
+
+<section id="equipe">
+  <h2>Manicures</h2>
+  <div class="equipe">
+    <div class="pessoa"><i style="background:#B3123F">J</i><div>Júlia<small>Gel e alongamento</small></div></div>
+    <div class="pessoa"><i style="background:#7A2E5C">P</i><div>Paula<small>Pé e mão</small></div></div>
+    <div class="pessoa"><i style="background:#3C5A8A">L</i><div>Lívia<small>Nail art</small></div></div>
+  </div>
+</section>
+
+<footer id="onde">Endereço de exemplo · Av. Central, 700, sala 7 · Nomes, preços e endereço são fictícios.</footer>
+</body>
+</html>

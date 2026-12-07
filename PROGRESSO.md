@@ -10,12 +10,18 @@ Pasta do projeto: `C:\Users\e4u\Downloads\fiob-site`
 
 ## 2. O que já foi feito
 - Site novo, do zero, inspirado no exemplo do Pinterest (EnDas, Dribbble): escuro, título grande e fino,
-  composição de telas à direita com pedaços flutuando, linha de números, vitrine, carrossel, faixa de logos,
-  chamada final e rodapé.
-- Seções: abertura · clientes (vitrine com botão Celular/Computador) · benefícios (carrossel com setas) ·
-  faixa de logos · como funciona (3 passos) · perguntas frequentes · chamada para o WhatsApp · rodapé.
-- Clientes mostrados (autorizado pelo Wesley em 07/12/2026): Junin Corte, DuCorte, GB Barbearia, Mister Gustha.
-  Prints tirados dos sites no ar em 07/12/2026 (`img/clientes/`). Cada cartão abre o site do cliente.
+  composição de telas à direita com pedaços flutuando.
+- **Versão 2 (07/12/2026)**, a pedido do Wesley: sem contagem de clientes/negócios; site maior, com mais informação.
+  Seções: abertura · dores (antes × com o Fiob) · sites (filtro Barbearia/Sobrancelha/Unhas + Celular/Computador) ·
+  benefícios (carrossel) · **comissões** (painel de fechamento de exemplo) · financeiro · agenda · WhatsApp
+  (linha do tempo das mensagens) · equipe (tabela dono × profissional) · segurança · como funciona · dúvidas · contato.
+- **Exemplos fictícios** (unissex) em :  (Arco & Traço, verde sálvia, Instrument Serif) e
+   (Nº7 Esmalteria, cereja, Unbounded). Só demonstração, com aviso "Exemplo fictício" no topo; não são
+  clientes e não estão no sistema. Aparecem na vitrine com o selo "Exemplo".
+- Clientes reais na vitrine (autorizados em 07/12/2026): Junin Corte, DuCorte, GB Barbearia, Mister Gustha.
+- Regras de comissão conferidas no código (): % por profissional em pontos-base,
+  parte calculada na gravação e nunca recalculada, quem recebeu (casa/profissional), fechamento diário/semanal/
+  quinzenal/mensal, resultado "casa paga" ou "colaborador repassa", fechamento pode ser desfeito.
 - Testado em 360px, 390px e 1280px: sem rolagem lateral, botões ≥ 44px, sem erros.
 
 ## 3. Pendências

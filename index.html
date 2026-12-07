@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Fiob · Site, agenda e financeiro para negócios de beleza</title>
-  <meta name="description" content="O Fiob cria o site da sua barbearia ou salão com a sua marca, organiza a agenda, avisa os clientes no WhatsApp e soma o caixa de cada atendimento.">
+  <title>Fiob · Site, agenda, comissões e financeiro para negócios de beleza</title>
+  <meta name="description" content="O Fiob cria o site do seu negócio de beleza com a sua marca, organiza a agenda, avisa os clientes no WhatsApp, calcula as comissões e soma o caixa de cada atendimento.">
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#0A0A0A">
   <link rel="icon" href="img/marca/favicon.svg" type="image/svg+xml">
@@ -30,6 +30,8 @@
       <symbol id="ic-whats" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></symbol>
       <symbol id="ic-insta" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4Z"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></symbol>
       <symbol id="ic-seta" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></symbol>
+      <symbol id="ic-ok" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+      <symbol id="ic-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M7 7l10 10M17 7L7 17"/></symbol>
       <symbol id="dobra" viewBox="0 0 56 24"><polygon points="0,0 56,0 56,24 21.6,24" fill="var(--rose)"/></symbol>
     </defs>
   </svg>
@@ -40,9 +42,10 @@
     <div class="topo__in">
       <a class="topo__logo" href="#topo" aria-label="Fiob, voltar ao início"><svg viewBox="0 0 346 180" aria-hidden="true"><use href="#logo"/></svg></a>
       <nav class="topo__menu" aria-label="Principal">
-        <a href="#clientes">Clientes</a>
-        <a href="#beneficios">Benefícios</a>
-        <a href="#como-funciona">Como funciona</a>
+        <a href="#sites">Sites</a>
+        <a href="#comissoes">Comissões</a>
+        <a href="#financeiro">Financeiro</a>
+        <a href="#whatsapp">WhatsApp</a>
         <a href="#duvidas">Dúvidas</a>
       </nav>
       <a class="botao botao--rose botao--p js-whats" href="#contato">Quero o Fiob</a>
@@ -55,10 +58,10 @@
       <div class="abertura__in">
         <div class="abertura__texto">
           <h1>Seu negócio de beleza com site próprio, agenda online e caixa organizado.</h1>
-          <p class="abertura__lead">O Fiob monta o site com a cara da sua barbearia ou salão. Seus clientes marcam sozinhos, o WhatsApp avisa e você acompanha tudo num painel só.</p>
+          <p class="abertura__lead">Para barbearias, salões, estúdios de sobrancelha e esmalterias. O Fiob monta o site com a sua cara, seus clientes marcam sozinhos, o WhatsApp avisa e as comissões fecham sem calculadora.</p>
           <div class="abertura__acoes">
             <a class="botao botao--rose js-whats" href="#contato"><svg aria-hidden="true"><use href="#ic-whats"/></svg>Quero o Fiob</a>
-            <a class="link-linha" href="#clientes">Ver sites de clientes</a>
+            <a class="link-linha" href="#sites">Ver os sites</a>
           </div>
         </div>
 
@@ -69,38 +72,52 @@
             <img src="img/clientes/junincorte-computador.webp" width="1280" height="800" alt="">
           </figure>
           <figure class="celular flutua">
-            <img src="img/clientes/gbbarbearia-celular.webp" width="600" height="1299" alt="">
+            <img src="img/clientes/exemplo-unhas-celular.webp" width="600" height="1299" alt="">
           </figure>
           <svg class="peca peca--1"><use href="#dobra"/></svg>
           <svg class="peca peca--2"><use href="#dobra"/></svg>
           <svg class="peca peca--3"><use href="#dobra"/></svg>
         </div>
       </div>
+    </section>
 
-      <div class="numeros">
-        <dl class="numeros__lista">
-          <div><dt>4</dt><dd>negócios com site no ar</dd></div>
-          <div><dt>0</dt><dd>aplicativo para o cliente baixar</dd></div>
-          <div><dt>24h e 2h</dt><dd>lembrete no WhatsApp antes do horário</dd></div>
-        </dl>
-        <div class="numeros__clientes">
-          <ul class="pilha">
-            <li><img src="img/clientes/junincorte-logo.webp" alt="Junin Corte" width="80" height="80"></li>
-            <li><img src="img/clientes/ducorte-logo.webp" alt="DuCorte" width="80" height="80"></li>
-            <li><img src="img/clientes/gbbarbearia-logo.webp" alt="GB Barbearia" width="80" height="80"></li>
-            <li><img src="img/clientes/mistergusta-logo.webp" alt="Mister Gustha" width="80" height="80"></li>
-          </ul>
-          <p>Junin Corte, DuCorte, GB Barbearia e Mister Gustha já atendem pelo Fiob.</p>
-        </div>
+    <!-- DORES -->
+    <section class="secao dores" aria-labelledby="t-dores">
+      <div class="dores__in">
+        <h2 id="t-dores">Se o seu dia é assim, o Fiob foi feito para você.</h2>
+        <ul class="dores__lista">
+          <li>
+            <p class="dores__antes"><svg aria-hidden="true"><use href="#ic-x"/></svg>Você passa o dia respondendo “tem horário hoje?” no WhatsApp, entre um atendimento e outro.</p>
+            <p class="dores__depois"><svg aria-hidden="true"><use href="#ic-ok"/></svg>O cliente vê os horários livres no seu site e marca sozinho, a qualquer hora.</p>
+          </li>
+          <li>
+            <p class="dores__antes"><svg aria-hidden="true"><use href="#ic-x"/></svg>O cliente esquece, não avisa e a cadeira fica vazia.</p>
+            <p class="dores__depois"><svg aria-hidden="true"><use href="#ic-ok"/></svg>Lembrete automático no WhatsApp 24 horas e 2 horas antes, com link para remarcar.</p>
+          </li>
+          <li>
+            <p class="dores__antes"><svg aria-hidden="true"><use href="#ic-x"/></svg>No fim da semana, a comissão vira conta na calculadora e discussão sobre quem ficou com o Pix.</p>
+            <p class="dores__depois"><svg aria-hidden="true"><use href="#ic-ok"/></svg>Cada pagamento já calcula a parte do profissional e registra com quem o dinheiro ficou.</p>
+          </li>
+          <li>
+            <p class="dores__antes"><svg aria-hidden="true"><use href="#ic-x"/></svg>O caixa fica no caderno e você não sabe quanto entrou no mês.</p>
+            <p class="dores__depois"><svg aria-hidden="true"><use href="#ic-ok"/></svg>Entradas por Pix, cartão e dinheiro, despesas e relatórios num painel só.</p>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <!-- CLIENTES -->
-    <section class="secao clientes" id="clientes" aria-labelledby="t-clientes">
+    <!-- SITES -->
+    <section class="secao clientes" id="sites" aria-labelledby="t-clientes">
       <div class="clientes__in">
         <div class="clientes__cab">
-          <h2 id="t-clientes">Cada cliente com a sua própria cara.</h2>
-          <p>Estes são sites que criamos e que estão no ar agora. Mesmo sistema por trás, visual feito sob medida para cada negócio.</p>
+          <h2 id="t-clientes">Um site com a cara de cada negócio.</h2>
+          <p>Barbearia, sobrancelha ou unhas: o sistema é o mesmo, o visual é feito sob medida. Os marcados como exemplo são demonstrações criadas pelo Fiob.</p>
+          <div class="filtros" role="group" aria-label="Filtrar por tipo de negócio">
+            <button type="button" class="filtro" data-tipo="todos" aria-pressed="true">Todos</button>
+            <button type="button" class="filtro" data-tipo="barbearia" aria-pressed="false">Barbearia</button>
+            <button type="button" class="filtro" data-tipo="sobrancelha" aria-pressed="false">Sobrancelha</button>
+            <button type="button" class="filtro" data-tipo="unhas" aria-pressed="false">Unhas</button>
+          </div>
           <div class="alternar" role="group" aria-label="Ver os sites no">
             <button type="button" class="alternar__b" data-modo="celular" aria-pressed="true">Celular</button>
             <button type="button" class="alternar__b" data-modo="computador" aria-pressed="false">Computador</button>
@@ -108,7 +125,23 @@
         </div>
 
         <ul class="vitrine" data-modo="celular">
-          <li class="caso">
+          <li class="caso" data-tipo="sobrancelha">
+            <a href="exemplos/sobrancelha/" target="_blank" rel="noopener">
+              <div class="caso__img canto"><span class="selo">Exemplo</span><img loading="lazy" src="img/clientes/exemplo-sobrancelha-celular.webp" data-celular="img/clientes/exemplo-sobrancelha-celular.webp" data-computador="img/clientes/exemplo-sobrancelha-computador.webp" width="600" height="1299" alt="Exemplo de site para estúdio de sobrancelhas"></div>
+              <h3>Arco &amp; Traço</h3>
+              <p>Estúdio de sobrancelhas: verde sálvia, letra fina e desenho do arco.</p>
+              <span class="caso__link">Ver o exemplo</span>
+            </a>
+          </li>
+          <li class="caso" data-tipo="unhas">
+            <a href="exemplos/unhas/" target="_blank" rel="noopener">
+              <div class="caso__img canto"><span class="selo">Exemplo</span><img loading="lazy" src="img/clientes/exemplo-unhas-celular.webp" data-celular="img/clientes/exemplo-unhas-celular.webp" data-computador="img/clientes/exemplo-unhas-computador.webp" width="600" height="1299" alt="Exemplo de site para esmalteria"></div>
+              <h3>Nº7 Esmalteria</h3>
+              <p>Esmalteria: cores da semana na entrada e preços à vista.</p>
+              <span class="caso__link">Ver o exemplo</span>
+            </a>
+          </li>
+          <li class="caso" data-tipo="barbearia">
             <a href="https://junincorte.fiob.com.br/" target="_blank" rel="noopener">
               <div class="caso__img canto"><img loading="lazy" src="img/clientes/junincorte-celular.webp" data-celular="img/clientes/junincorte-celular.webp" data-computador="img/clientes/junincorte-computador.webp" width="600" height="1299" alt="Página inicial do site da Junin Corte"></div>
               <h3>Junin Corte</h3>
@@ -116,7 +149,7 @@
               <span class="caso__link">Abrir o site</span>
             </a>
           </li>
-          <li class="caso">
+          <li class="caso" data-tipo="barbearia">
             <a href="https://ducorte.fiob.com.br/" target="_blank" rel="noopener">
               <div class="caso__img canto"><img loading="lazy" src="img/clientes/ducorte-celular.webp" data-celular="img/clientes/ducorte-celular.webp" data-computador="img/clientes/ducorte-computador.webp" width="600" height="1299" alt="Página inicial do site da DuCorte"></div>
               <h3>DuCorte</h3>
@@ -124,7 +157,7 @@
               <span class="caso__link">Abrir o site</span>
             </a>
           </li>
-          <li class="caso">
+          <li class="caso" data-tipo="barbearia">
             <a href="https://gbbarbearia.fiob.com.br/" target="_blank" rel="noopener">
               <div class="caso__img canto"><img loading="lazy" src="img/clientes/gbbarbearia-celular.webp" data-celular="img/clientes/gbbarbearia-celular.webp" data-computador="img/clientes/gbbarbearia-computador.webp" width="600" height="1299" alt="Página inicial do site da GB Barbearia"></div>
               <h3>GB Barbearia</h3>
@@ -132,7 +165,7 @@
               <span class="caso__link">Abrir o site</span>
             </a>
           </li>
-          <li class="caso">
+          <li class="caso" data-tipo="barbearia">
             <a href="https://mistergusta.fiob.com.br/" target="_blank" rel="noopener">
               <div class="caso__img canto"><img loading="lazy" src="img/clientes/mistergusta-celular.webp" data-celular="img/clientes/mistergusta-celular.webp" data-computador="img/clientes/mistergusta-computador.webp" width="600" height="1299" alt="Página inicial do site da Mister Gustha"></div>
               <h3>Mister Gustha</h3>
@@ -144,12 +177,12 @@
       </div>
     </section>
 
-    <!-- BENEFÍCIOS -->
+    <!-- BENEFÍCIOS (resumo) -->
     <section class="secao beneficios" id="beneficios" aria-labelledby="t-beneficios">
       <div class="beneficios__cab">
         <div>
           <h2 id="t-beneficios">Tudo o que o seu negócio precisa, sem planilha e sem caderno.</h2>
-          <p>Do primeiro clique do cliente até o fechamento do caixa.</p>
+          <p>Do primeiro clique do cliente até o fechamento das comissões.</p>
         </div>
         <div class="setas">
           <button type="button" class="seta js-ant" aria-label="Benefício anterior"><svg aria-hidden="true"><use href="#ic-seta"/></svg></button>
@@ -160,8 +193,8 @@
       <ul class="trilho" tabindex="0" aria-label="Benefícios do Fiob (role para o lado)">
         <li class="card">
           <div class="mini mini--marca" aria-hidden="true">
-            <span class="mini__url">sua-barbearia.fiob.com.br</span>
-            <span class="mini__cores"><i style="background:#C9A227"></i><i style="background:#2563EB"></i><i style="background:#A95A66"></i><i style="background:#F4F1F0"></i></span>
+            <span class="mini__url">seu-negocio.fiob.com.br</span>
+            <span class="mini__cores"><i style="background:#C9A227"></i><i style="background:#5B6849"></i><i style="background:#B3123F"></i><i style="background:#F4F1F0"></i></span>
           </div>
           <h3>Site com a sua marca</h3>
           <p>Logo, cores, fontes, fotos e vídeo do seu negócio. Endereço próprio e QR code para imprimir no balcão.</p>
@@ -181,40 +214,188 @@
           <p>Confirmação na hora, lembretes 24h e 2h antes e aviso de remarcação. Cada profissional recebe os horários dele.</p>
         </li>
         <li class="card">
+          <div class="mini mini--equipe" aria-hidden="true">
+            <span><i>A</i>Ana · 40% <em>R$ 412,00</em></span>
+            <span><i>B</i>Bruno · 45% <em>R$ 538,50</em></span>
+          </div>
+          <h3>Comissão sem calculadora</h3>
+          <p>Porcentagem de cada profissional, parte calculada a cada pagamento e fechamento que diz quem paga quem.</p>
+        </li>
+        <li class="card">
           <div class="mini mini--caixa" aria-hidden="true">
             <span><b>Pix</b><i style="--w:78%"></i></span>
             <span><b>Cartão</b><i style="--w:52%"></i></span>
             <span><b>Dinheiro</b><i style="--w:30%"></i></span>
           </div>
-          <h3>Caixa que fecha sozinho</h3>
-          <p>Cada atendimento concluído entra no financeiro: Pix, dinheiro e cartão, comissão calculada e relatórios em PDF e planilha.</p>
-        </li>
-        <li class="card">
-          <div class="mini mini--equipe" aria-hidden="true">
-            <span><i>D</i>Dono <em>vê tudo</em></span>
-            <span><i>P</i>Profissional <em>vê a agenda dele</em></span>
-          </div>
-          <h3>Equipe no lugar certo</h3>
-          <p>Cada profissional com acesso próprio, vendo a agenda e a comissão dele. O faturamento do negócio fica com o dono.</p>
+          <h3>Caixa organizado</h3>
+          <p>Cada atendimento concluído entra no financeiro, com despesas, estoque e relatórios em PDF e planilha.</p>
         </li>
         <li class="card">
           <div class="mini mini--ia" aria-hidden="true">
-            <span class="balao balao--eu">Cancela o horário das 15h.</span>
-            <span class="balao">Vou cancelar o horário das 15h. Confirma? Responda SIM.</span>
+            <span class="balao balao--eu">Quanto entrou hoje?</span>
+            <span class="balao">Vou consultar o sistema e te mando o resumo do dia.</span>
           </div>
           <h3>Pergunte ao sistema pelo WhatsApp</h3>
-          <p>Recurso extra para o dono e a equipe: consulte agenda e faturamento por mensagem. Qualquer ação só acontece depois do seu SIM.</p>
+          <p>Recurso extra para o dono e a equipe: consulte agenda e faturamento por mensagem. Ações só acontecem depois do seu SIM.</p>
         </li>
       </ul>
     </section>
 
-    <!-- FAIXA DE CLIENTES -->
-    <section class="faixa" aria-label="Quem já usa o Fiob">
-      <ul>
-        <li><img loading="lazy" src="img/clientes/junincorte-logo.webp" alt="Junin Corte" height="48"></li>
-        <li><img loading="lazy" src="img/clientes/ducorte-logo.webp" alt="DuCorte" height="48"></li>
-        <li><img loading="lazy" src="img/clientes/gbbarbearia-logo.webp" alt="GB Barbearia" height="48"></li>
-        <li><img loading="lazy" src="img/clientes/mistergusta-logo.webp" alt="Mister Gustha" height="48"></li>
+    <!-- COMISSÕES -->
+    <section class="secao recurso" id="comissoes" aria-labelledby="t-comissoes">
+      <div class="recurso__in">
+        <div class="recurso__texto">
+          <h2 id="t-comissoes">Comissão certa, sem conta de cabeça e sem briga.</h2>
+          <p class="recurso__lead">Você define a porcentagem de cada profissional. A cada pagamento registrado, o Fiob calcula a parte dele e anota com quem o dinheiro ficou.</p>
+          <ul class="lista-ok">
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Porcentagem por profissional</b>, até com vírgula, como 42,5%.</span></li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Calculada na hora do pagamento.</b> Se você mudar a porcentagem depois, o que já foi pago não muda.</span></li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Sabe com quem ficou o dinheiro:</b> Pix na chave do profissional ou dinheiro no caixa da casa.</span></li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Fechamento diário, semanal, quinzenal ou mensal</b>, mostrando se a casa paga ao profissional ou se ele repassa à casa.</span></li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Reembolso e cancelamento ajustam a comissão sozinhos.</b> Um fechamento pode ser desfeito, com o motivo registrado.</span></li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Cada profissional vê só a comissão dele</b>, no painel ou no resumo do WhatsApp.</span></li>
+          </ul>
+        </div>
+
+        <div class="painel" aria-label="Exemplo de fechamento de comissão">
+          <div class="painel__topo"><b>Fechamento da semana</b><span>01 a 07 dez</span></div>
+          <div class="painel__pessoa">
+            <div class="painel__nome"><i>A</i><div>Ana<small>Comissão 40%</small></div></div>
+            <dl>
+              <div><dt>Atendimentos</dt><dd>R$ 1.030,00</dd></div>
+              <div><dt>Parte da Ana</dt><dd>R$ 412,00</dd></div>
+              <div><dt>Ficou com ela (Pix)</dt><dd>R$ 180,00</dd></div>
+            </dl>
+            <p class="painel__resultado painel__resultado--paga">A casa paga R$ 232,00 para a Ana</p>
+          </div>
+          <div class="painel__pessoa">
+            <div class="painel__nome"><i>B</i><div>Bruno<small>Comissão 45%</small></div></div>
+            <dl>
+              <div><dt>Atendimentos</dt><dd>R$ 1.196,67</dd></div>
+              <div><dt>Parte do Bruno</dt><dd>R$ 538,50</dd></div>
+              <div><dt>Ficou com ele (Pix)</dt><dd>R$ 610,00</dd></div>
+            </dl>
+            <p class="painel__resultado">Bruno repassa R$ 71,50 para a casa</p>
+          </div>
+          <p class="painel__nota">Nomes e valores de exemplo.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINANCEIRO -->
+    <section class="secao recurso recurso--inverso" id="financeiro" aria-labelledby="t-financeiro">
+      <div class="recurso__in">
+        <div class="recurso__texto">
+          <h2 id="t-financeiro">Você sabe quanto entrou hoje, na semana e no mês.</h2>
+          <p class="recurso__lead">Ao concluir um atendimento, você marca como foi pago. O Fiob soma, separa e organiza o resto.</p>
+          <ul class="lista-ok">
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Entradas por Pix, cartão e dinheiro</b>, por dia, semana e mês.</span></li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Despesas por categoria:</b> aluguel, produtos, manutenção, marketing e outras.</span></li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Produtos e estoque</b> com aviso quando um item está acabando.</span></li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Pacotes e planos</b>: quem tem pacote vê o horário sair pelo pacote.</span></li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Relatórios em PDF e planilha</b> para guardar ou mandar ao contador.</span></li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Nada é apagado:</b> toda correção fica registrada, com quem fez e quando.</span></li>
+          </ul>
+        </div>
+
+        <div class="painel" aria-label="Exemplo do resumo financeiro">
+          <div class="painel__topo"><b>Hoje</b><span>18 atendimentos concluídos</span></div>
+          <p class="painel__total">R$ 1.264,00</p>
+          <div class="barras">
+            <span><b>Pix</b><i style="--w:62%"></i><em>R$ 784,00</em></span>
+            <span><b>Cartão</b><i style="--w:28%"></i><em>R$ 355,00</em></span>
+            <span><b>Dinheiro</b><i style="--w:10%"></i><em>R$ 125,00</em></span>
+          </div>
+          <div class="painel__alerta">Estoque baixo: pomada modeladora (2 unidades)</div>
+          <p class="painel__nota">Valores de exemplo.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- AGENDA -->
+    <section class="secao recurso" id="agenda" aria-labelledby="t-agenda">
+      <div class="recurso__in">
+        <div class="recurso__texto">
+          <h2 id="t-agenda">Uma agenda só, separada por profissional.</h2>
+          <p class="recurso__lead">Horários do site, do WhatsApp e do balcão caem no mesmo lugar. Ninguém marca em cima de ninguém.</p>
+          <ul class="lista-ok">
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Respeita expediente, pausas, folgas e bloqueios</b> de cada profissional.</span></li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Você decide</b> a antecedência mínima e até quantos dias à frente dá para marcar.</span></li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Andamento de cada atendimento:</b> agendado, confirmado, em atendimento, concluído ou não compareceu.</span></li>
+            <li><svg aria-hidden="true"><use href="#ic-ok"/></svg><span><b>Um ou mais serviços</b> no mesmo horário, com duração e preço somados.</span></li>
+          </ul>
+        </div>
+
+        <div class="painel painel--agenda" aria-label="Exemplo de agenda do dia">
+          <div class="painel__topo"><b>Agenda de hoje</b><span>quarta, 9 de dezembro</span></div>
+          <ul class="agenda">
+            <li><time>09:00</time><div>Lucas<small>Corte + barba · Bruno</small></div><span class="estado estado--ok">Concluído</span></li>
+            <li><time>10:30</time><div>Fernanda<small>Design com henna · Ana</small></div><span class="estado estado--agora">Em atendimento</span></li>
+            <li><time>11:15</time><div>Priscila<small>Pé e mão · Carla</small></div><span class="estado">Confirmado</span></li>
+            <li><time>14:00</time><div>Rodrigo<small>Degradê · Bruno</small></div><span class="estado">Agendado</span></li>
+          </ul>
+          <p class="painel__nota">Nomes de exemplo.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHATSAPP -->
+    <section class="secao zap" id="whatsapp" aria-labelledby="t-zap">
+      <div class="zap__in">
+        <h2 id="t-zap">O WhatsApp trabalha por você.</h2>
+        <p class="zap__lead">Mensagens automáticas saem do número do seu próprio negócio, só para atendimento, nunca propaganda em massa.</p>
+        <ol class="linha-tempo">
+          <li><b>Confirmação</b><span>Assim que o cliente marca, com o link da reserva.</span></li>
+          <li><b>Lembrete 24h antes</b><span>Com o link para remarcar ou cancelar.</span></li>
+          <li><b>Lembrete 2h antes</b><span>Para o cliente não esquecer de sair de casa.</span></li>
+          <li><b>Novo horário</b><span>Cada profissional recebe os agendamentos dele.</span></li>
+          <li><b>Resumo do dia</b><span>De manhã, para o dono e para cada profissional.</span></li>
+          <li><b>Fechar o dia</b><span>Pergunta como foi pago o que ficou sem registro.</span></li>
+        </ol>
+        <div class="zap__extra">
+          <div>
+            <h3>Menu automático para o cliente</h3>
+            <p>O cliente digita números para marcar, consultar, remarcar ou cancelar, com as mesmas regras do site.</p>
+          </div>
+          <div>
+            <h3>IA para o dono e a equipe</h3>
+            <p>Recurso extra: pergunte quanto entrou ou como está a agenda. Cada pessoa vê só o que pode ver no painel.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EQUIPE -->
+    <section class="secao equipe" id="equipe" aria-labelledby="t-equipe">
+      <div class="equipe__in">
+        <div>
+          <h2 id="t-equipe">Cada um vê o que precisa ver.</h2>
+          <p class="recurso__lead">Cada profissional tem acesso próprio. O faturamento do negócio fica com o dono.</p>
+        </div>
+        <div class="tabela-rolar">
+          <table class="tabela">
+            <thead><tr><th scope="col">No painel</th><th scope="col">Dono</th><th scope="col">Profissional</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Agenda</th><td>De todos</td><td>Só a dele</td></tr>
+              <tr><th scope="row">Clientes</th><td>Todos</td><td>Os que ele atendeu</td></tr>
+              <tr><th scope="row">Registrar pagamento</th><td>Sim</td><td>Se o dono permitir</td></tr>
+              <tr><th scope="row">Financeiro</th><td>Completo</td><td>Só a própria comissão</td></tr>
+              <tr><th scope="row">Serviços, preços e equipe</th><td>Edita</td><td>Não</td></tr>
+              <tr><th scope="row">Código de acesso por e-mail</th><td>Obrigatório</td><td>Opcional</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEGURANÇA -->
+    <section class="secao seguranca" aria-labelledby="t-seguranca">
+      <h2 id="t-seguranca">Seus dados guardados com cuidado.</h2>
+      <ul class="seguranca__lista">
+        <li><b>Dados separados</b><span>Cada negócio tem os seus, sem misturar com ninguém.</span></li>
+        <li><b>Senha e código</b><span>O dono entra com senha e um código enviado por e-mail.</span></li>
+        <li><b>Cópia todos os dias</b><span>Cópia de segurança diária de tudo.</span></li>
+        <li><b>Suporte com permissão</b><span>A equipe Fiob só acessa com a sua autorização, por 24 horas.</span></li>
       </ul>
     </section>
 
@@ -249,8 +430,16 @@
           <p>Não. O Fiob funciona no navegador do computador e do celular. O cliente agenda pela página do seu negócio, sem baixar aplicativo e sem criar senha.</p>
         </details>
         <details>
-          <summary>Serve só para barbearia?</summary>
+          <summary>Serve para salão, sobrancelha e unhas?</summary>
           <p>O Fiob nasceu em barbearias e serve para negócios de beleza que trabalham com hora marcada e profissionais com agenda própria. Na conversa a gente confere se atende o seu caso.</p>
+        </details>
+        <details>
+          <summary>Cada profissional pode ter uma porcentagem diferente?</summary>
+          <p>Sim. Cada profissional tem a própria porcentagem, e o fechamento pode ser diário, semanal, quinzenal ou mensal.</p>
+        </details>
+        <details>
+          <summary>E quando o cliente paga o Pix direto para o profissional?</summary>
+          <p>Você registra que o dinheiro ficou com ele. No fechamento, o Fiob desconta isso da comissão e mostra se a casa ainda paga ou se o profissional repassa a diferença.</p>
         </details>
         <details>
           <summary>Eu mesmo mudo a aparência do site?</summary>
@@ -266,11 +455,7 @@
         </details>
         <details>
           <summary>O WhatsApp é a integração oficial?</summary>
-          <p>Não. O Fiob conecta o número do seu negócio como um aparelho, igual ao WhatsApp Web. As mensagens dependem dessa conexão e podem atrasar; o painel mostra a situação dos envios. Só mensagens de atendimento, nunca propaganda em massa.</p>
-        </details>
-        <details>
-          <summary>Como os meus dados ficam protegidos?</summary>
-          <p>Cada negócio tem os dados separados. O dono entra com senha e um código enviado por e-mail, e há cópia de segurança todos os dias. O suporte só acessa com a sua autorização, por 24 horas.</p>
+          <p>Não. O Fiob conecta o número do seu negócio como um aparelho, igual ao WhatsApp Web. As mensagens dependem dessa conexão e podem atrasar; o painel mostra a situação dos envios.</p>
         </details>
         <details>
           <summary>Quanto custa?</summary>
@@ -294,12 +479,14 @@
     <div class="rodape__in">
       <div>
         <svg class="rodape__logo" viewBox="0 0 346 180" role="img" aria-label="Fiob"><use href="#logo"/></svg>
-        <p>Site, agenda e financeiro para negócios de beleza.</p>
+        <p>Site, agenda, comissões e financeiro para negócios de beleza.</p>
       </div>
       <nav aria-label="Rodapé">
-        <a href="#clientes">Clientes</a>
-        <a href="#beneficios">Benefícios</a>
-        <a href="#como-funciona">Como funciona</a>
+        <a href="#sites">Sites</a>
+        <a href="#comissoes">Comissões</a>
+        <a href="#financeiro">Financeiro</a>
+        <a href="#agenda">Agenda</a>
+        <a href="#whatsapp">WhatsApp</a>
         <a href="#duvidas">Dúvidas</a>
       </nav>
       <div class="rodape__redes">

@@ -53,6 +53,18 @@
     });
   });
 
+  // Sites: filtrar por tipo de negócio
+  var filtros = document.querySelectorAll('.filtro');
+  filtros.forEach(function (f) {
+    f.addEventListener('click', function () {
+      var tipo = f.dataset.tipo;
+      filtros.forEach(function (x) { x.setAttribute('aria-pressed', String(x === f)); });
+      vitrine.querySelectorAll('.caso').forEach(function (c) {
+        c.hidden = tipo !== 'todos' && c.dataset.tipo !== tipo;
+      });
+    });
+  });
+
   // Benefícios: setas para passar os cartões
   var trilho = document.querySelector('.trilho');
   var ant = document.querySelector('.js-ant');
